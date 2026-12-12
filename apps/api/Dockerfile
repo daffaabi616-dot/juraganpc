@@ -11,6 +11,7 @@ RUN bun install --frozen-lockfile
 # Salin source
 COPY apps/api ./apps/api
 COPY packages/catalog ./packages/catalog
+COPY tsconfig.base.json ./tsconfig.base.json
 
 ENV NODE_ENV=production
 ENV PORT=4000
