@@ -12,6 +12,7 @@ RUN bun install --frozen-lockfile
 COPY apps/api ./apps/api
 COPY packages/catalog ./packages/catalog
 COPY tsconfig.base.json ./tsconfig.base.json
+COPY tsconfig.base.json ./tsconfig.json
 
 ENV NODE_ENV=production
 ENV PORT=4000
