@@ -4,6 +4,10 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COMPONENTS, PRESETS, presetItems, type Component } from '@juraganpc/catalog';
 import { loadState, saveState, supabaseEnabled } from './supabase.ts';
+import { hashPassword } from './password.ts';
+
+/** Sandi akun demo: demo123. Hanya dipakai di data contoh. */
+const DEMO_PASSWORD_HASH = hashPassword('demo123');
 
 export type Role = 'customer' | 'staff' | 'owner';
 export type OrderStatus =
@@ -400,7 +404,7 @@ export class StoreService {
     return {
       components,
       users: [
-        ...DEMO_USERS,
+        ...DEMO_USERS.map((user) => ({ ...user, passwordHash: DEMO_PASSWORD_HASH })),
         ...orders
           .filter((o) => o.customer.email && !DEMO_USERS.some((u) => u.email === o.customer.email))
           .map((o, i) => ({
@@ -454,7 +458,12 @@ export class StoreService {
   private normalize(db: Db): Db {
     const next = { ...this.seed(), ...db } as Db;
     next.components = db.components ?? next.components;
-    next.users = (db.users ?? next.users).map((u) => ({ active: true, ...u }));
+    const demoEmails = new Set(DEMO_USERS.map((user) => user.email));
+    next.users = (db.users ?? next.users).map((u) => ({
+      active: true,
+      ...u,
+      ...(u.passwordHash || !demoEmails.has(u.email) ? {} : { passwordHash: DEMO_PASSWORD_HASH }),
+    }));
     next.builds = db.builds ?? [];
     next.orders = (db.orders ?? next.orders).map((o) => ({ warehouseId: MAIN_WAREHOUSE, ...o }));
     next.otps = db.otps ?? {};
