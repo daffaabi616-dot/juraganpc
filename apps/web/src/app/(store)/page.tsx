@@ -96,7 +96,7 @@ export default function HomePage() {
               <Link href="/katalog" className="btn btn-ghost">
                 Lihat katalog
               </Link>
-              <a href="https://wa.me/6281234567890" className="btn btn-dark">
+              <a href="https://wa.me/628567955515" className="btn btn-dark">
                 Konsultasi WhatsApp
               </a>
             </div>
@@ -334,7 +334,7 @@ export default function HomePage() {
               Kirim budget dan kebutuhan Anda. Tim JuraganPC bantu susun rakitan paling optimal.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href="https://wa.me/6281234567890" className="btn btn-primary">
+              <a href="https://wa.me/628567955515" className="btn btn-primary">
                 Chat WhatsApp
               </a>
               <Link href="/rakit?preset=mid-end" className="btn btn-ghost">

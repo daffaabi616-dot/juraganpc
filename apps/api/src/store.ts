@@ -245,7 +245,7 @@ export const DEFAULT_SETTINGS: Settings = {
   location: 'Jl. Mangga Dua Raya 18, Jakarta Utara',
   storeName: 'JuraganPC',
   tagline: 'Rakit PC impian tanpa salah komponen',
-  whatsapp: '6281234567890',
+  whatsapp: '628567955515',
   bankAccount: 'BCA 1234567890 a.n. JuraganPC',
   taxPercent: 11,
   shippingFlat: 25_000,

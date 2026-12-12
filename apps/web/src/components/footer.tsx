@@ -36,7 +36,7 @@ export function Footer({ lang = 'id' }: { lang?: Lang }) {
           <div className="mb-3 text-xs font-bold uppercase tracking-widest text-slate-500">{t.help}</div>
           <ul className="space-y-2 text-sm text-slate-300">
             <li>
-              <a href="https://wa.me/6281234567890" className="inline-flex items-center gap-2">
+              <a href="https://wa.me/628567955515" className="inline-flex items-center gap-2">
                 <MessageCircle size={14} /> {t.whatsapp}
               </a>
             </li>
