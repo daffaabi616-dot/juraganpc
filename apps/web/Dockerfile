@@ -1,4 +1,4 @@
-FROM oven/bun:1.4-alpine AS builder
+FROM oven/bun:1.4.2-alpine AS builder
 WORKDIR /app
 
 # Variabel ini dibaca saat build untuk rewrite /svc/* ke API.
@@ -8,7 +8,7 @@ ENV API_URL=${API_URL}
 COPY . .
 RUN bun install --frozen-lockfile && bun run --filter @juraganpc/web build
 
-FROM oven/bun:1.4-alpine AS runner
+FROM oven/bun:1.4.2-alpine AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 ENV PORT=3000
