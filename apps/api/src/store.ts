@@ -9,6 +9,13 @@ import { hashPassword } from './password.ts';
 /** Sandi akun demo: demo123. Hanya dipakai di data contoh. */
 const DEMO_PASSWORD_HASH = hashPassword('demo123');
 
+/** Email tetap untuk akun demo, agar data lama ikut pindah. */
+const DEMO_EMAILS: Record<string, string> = {
+  'u-customer': 'customer@demo.juraganpc.id',
+  'u-staff': 'staff@demo.juraganpc.id',
+  'u-owner': 'owner@demo.juraganpc.id',
+};
+
 export type Role = 'customer' | 'staff' | 'owner';
 export type OrderStatus =
   | 'menunggu'
@@ -239,8 +246,8 @@ export function defaultCost(price: number): number {
 }
 
 const DEMO_USERS: User[] = [
-  { id: 'u-customer', name: 'Budi Santoso', email: 'budi@demo.juraganpc.id', role: 'customer', active: true, createdAt: new Date().toISOString() },
-  { id: 'u-staff', name: 'Sari Wulandari', email: 'sari@demo.juraganpc.id', role: 'staff', active: true, createdAt: new Date().toISOString() },
+  { id: 'u-customer', name: 'Budi Santoso', email: 'customer@demo.juraganpc.id', role: 'customer', active: true, createdAt: new Date().toISOString() },
+  { id: 'u-staff', name: 'Sari Wulandari', email: 'staff@demo.juraganpc.id', role: 'staff', active: true, createdAt: new Date().toISOString() },
   { id: 'u-owner', name: 'Juragan PC', email: 'owner@demo.juraganpc.id', role: 'owner', active: true, createdAt: new Date().toISOString() },
 ];
 
@@ -459,11 +466,15 @@ export class StoreService {
     const next = { ...this.seed(), ...db } as Db;
     next.components = db.components ?? next.components;
     const demoEmails = new Set(DEMO_USERS.map((user) => user.email));
-    next.users = (db.users ?? next.users).map((u) => ({
-      active: true,
-      ...u,
-      ...(u.passwordHash || !demoEmails.has(u.email) ? {} : { passwordHash: DEMO_PASSWORD_HASH }),
-    }));
+    next.users = (db.users ?? next.users).map((u) => {
+      const email = DEMO_EMAILS[u.id] ?? u.email;
+      return {
+        active: true,
+        ...u,
+        email,
+        ...(u.passwordHash || !demoEmails.has(email) ? {} : { passwordHash: DEMO_PASSWORD_HASH }),
+      };
+    });
     next.builds = db.builds ?? [];
     next.orders = (db.orders ?? next.orders).map((o) => ({ warehouseId: MAIN_WAREHOUSE, ...o }));
     next.otps = db.otps ?? {};
