@@ -1,0 +1,21 @@
+{
+  "name": "juraganpc",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "bun scripts/report.ts && concurrently -n api,web -c blue,green \"bun run --filter @juraganpc/api dev\" \"bun run --filter @juraganpc/web dev\" \"bun scripts/report-watch.ts\"",
+    "build": "bun scripts/report.ts && bun run --filter @juraganpc/web build",
+    "start": "concurrently -n api,web -c blue,green \"bun run --filter @juraganpc/api start\" \"bun run --filter @juraganpc/web start\"",
+    "report": "bun scripts/report.ts",
+    "report:watch": "bun scripts/report-watch.ts",
+    "photos": "bun scripts/fetch-product-photos.ts",
+    "supabase:sync": "bun scripts/supabase-sync.ts",
+    "typecheck": "bun run --filter @juraganpc/api typecheck && bun run --filter @juraganpc/web typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "docx": "^9.16.2",
+    "typescript": "^5.9.3"
+  }
+}

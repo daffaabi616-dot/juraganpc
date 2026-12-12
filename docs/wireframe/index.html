@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wireframe JuraganPC — Semua Halaman</title>
+<style>
+  :root { --ink:#1f2937; --line:#9ca3af; --soft:#e5e7eb; --muted:#6b7280; --bg:#f3f4f6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:ui-sans-serif,system-ui,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  header.page { position:sticky; top:0; z-index:5; background:#111827; color:#f9fafb; padding:14px 22px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header.page h1 { margin:0; font-size:16px; letter-spacing:.2px; }
+  header.page p { margin:0; font-size:11px; color:#9ca3af; }
+  .wrap { display:grid; grid-template-columns:250px 1fr; min-height:100vh; }
+  nav.side { background:#fff; border-right:1px solid var(--soft); padding:16px 12px; position:sticky; top:52px; height:calc(100vh - 52px); overflow:auto; }
+  nav.side h2 { font-size:10px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); margin:16px 6px 6px; }
+  nav.side h2:first-child { margin-top:0; }
+  nav.side a { display:block; font-size:12px; color:var(--ink); text-decoration:none; padding:6px 8px; border-radius:6px; }
+  nav.side a:hover { background:var(--soft); }
+  main { padding:20px 24px 60px; }
+  .frame { background:#fff; border:1px solid #d1d5db; border-radius:10px; margin:0 0 26px; overflow:hidden; }
+  .chrome { display:flex; align-items:center; gap:8px; padding:8px 12px; background:#f9fafb; border-bottom:1px solid var(--soft); }
+  .dot { width:8px; height:8px; border-radius:50%; background:#d1d5db; }
+  .url { font-size:10px; color:var(--muted); background:#fff; border:1px solid var(--soft); border-radius:20px; padding:3px 10px; }
+  .frame h3 { margin:0; font-size:12px; font-weight:800; margin-left:auto; color:#374151; }
+  .screen { padding:14px; background:#fff; }
+  .muted { color:var(--muted); }
+  .tiny { font-size:9px; color:var(--muted); }
+  .bar { height:34px; border:1px solid var(--line); border-radius:6px; display:flex; align-items:center; gap:10px; padding:0 10px; background:#fafafa; }
+  .logo { width:22px; height:22px; border-radius:5px; background:#374151; }
+  .navline { display:flex; gap:10px; align-items:center; margin-left:12px; }
+  .navline span { font-size:10px; color:#4b5563; border-bottom:1px solid transparent; padding:4px 2px; }
+  .navline span.on { border-color:#111827; color:#111827; font-weight:700; }
+  .search { margin-left:auto; width:150px; height:22px; border:1px solid var(--line); border-radius:4px; background:#fff; }
+  .pill { border:1px solid var(--line); border-radius:20px; padding:2px 9px; font-size:9px; background:#fff; }
+  .pill.dark { background:#374151; color:#fff; border-color:#374151; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; height:28px; padding:0 14px; border:1px solid #374151; border-radius:5px; font-size:10px; background:#374151; color:#fff; }
+  .btn.ghost { background:#fff; color:#374151; }
+  .btn.sm { height:22px; padding:0 9px; font-size:9px; }
+  .row { display:flex; align-items:center; gap:10px; }
+  .between { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  .grid { display:grid; gap:10px; }
+  .g2 { grid-template-columns:repeat(2,1fr); }
+  .g3 { grid-template-columns:repeat(3,1fr); }
+  .g4 { grid-template-columns:repeat(4,1fr); }
+  .g2-1 { grid-template-columns:1.4fr .7fr; }
+  .g1-2 { grid-template-columns:.7fr 1.3fr; }
+  .card { border:1px solid var(--line); border-radius:7px; background:#fff; padding:9px; }
+  .img { height:70px; border:1px dashed var(--line); border-radius:5px; background:repeating-linear-gradient(45deg,#f3f4f6,#f3f4f6 6px,#eceff1 6px,#eceff1 12px); display:grid; place-items:center; font-size:9px; color:var(--muted); }
+  .img.tall { height:130px; }
+  .img.wide { height:92px; }
+  .line { height:7px; background:var(--soft); border-radius:3px; margin:5px 0; }
+  .line.w40 { width:40%; } .line.w60 { width:60%; } .line.w80 { width:80%; } .line.dark { background:#d1d5db; }
+  .field { height:26px; border:1px solid var(--line); border-radius:4px; background:#fff; display:flex; align-items:center; padding:0 8px; font-size:9px; color:var(--muted); }
+  .field.area { height:52px; align-items:flex-start; padding-top:6px; }
+  .label { font-size:9px; color:var(--muted); margin:6px 0 3px; }
+  .table { width:100%; border-collapse:collapse; font-size:9px; }
+  .table th { text-align:left; background:#f3f4f6; color:#4b5563; font-weight:700; padding:6px; border-bottom:1px solid var(--line); }
+  .table td { padding:6px; border-bottom:1px solid var(--soft); color:#4b5563; }
+  .box { border:1px solid var(--line); border-radius:6px; background:#fafafa; padding:8px; font-size:9px; color:#4b5563; }
+  .area { border:1px dashed var(--line); border-radius:6px; background:#fafafa; display:grid; place-items:center; color:var(--muted); font-size:9px; }
+  .hero { border:1px dashed var(--line); border-radius:8px; padding:16px; display:grid; grid-template-columns:1.1fr .9fr; gap:12px; background:#fafafa; }
+  .swatch { display:flex; gap:6px; align-items:center; font-size:9px; color:var(--muted); }
+  .swatch i { width:14px; height:14px; border-radius:3px; border:1px solid #cbd5e1; display:inline-block; }
+  .kpi { border:1px solid var(--line); border-radius:7px; padding:8px; background:#fff; }
+  .kpi b { display:block; font-size:14px; }
+  .sidebar { display:grid; gap:8px; }
+  .navh { display:flex; flex-wrap:wrap; gap:6px; border-bottom:1px solid var(--soft); padding-bottom:8px; margin-bottom:10px; }
+  .navh span { font-size:9px; border:1px solid var(--line); border-radius:4px; padding:4px 8px; background:#fff; }
+  .navh span.on { background:#374151; color:#fff; }
+  .sep { height:1px; background:var(--soft); margin:10px 0; }
+  .legend { background:#fff; border:1px solid var(--soft); border-radius:8px; padding:12px 16px; margin-bottom:18px; font-size:11px; color:#4b5563; display:flex; gap:18px; flex-wrap:wrap; }
+  .legend b { color:#111827; }
+  .note { font-size:9px; color:var(--muted); margin-top:6px; }
+  @media (max-width:900px){ .wrap{grid-template-columns:1fr} nav.side{position:static;height:auto} .g4,.g3,.g2,.g2-1,.g1-2,.hero{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header class="page">
+  <h1>Wireframe JuraganPC</h1>
+  <p>33 halaman · rendah warna · mengikuti komponen dan alur di kode</p>
+  <p style="margin-left:auto">Toko: oranye gelap · Panel: biru gelap · Semua ukuran kasar</p>
+</header>
+
+<div class="wrap">
+<nav class="side">
+  <h2>Toko (Customer)</h2>
+  <a href="#beranda">Beranda</a>
+  <a href="#katalog">Katalog</a>
+  <a href="#produk">Detail produk</a>
+  <a href="#rakit">Simulator rakit</a>
+  <a href="#banding-build">Bandingkan dua build</a>
+  <a href="#ekspor">Ekspor rakitan</a>
+  <a href="#bandingkan">Bandingkan komponen</a>
+  <a href="#checkout">Checkout</a>
+  <a href="#pembayaran">Pembayaran</a>
+  <a href="#login">Masuk</a>
+  <a href="#daftar">Daftar</a>
+  <a href="#lupa">Lupa kata sandi</a>
+  <a href="#akun">Akun customer</a>
+  <a href="#wishlist">Wishlist</a>
+  <a href="#informasi">Informasi</a>
+  <a href="#benchmark">Benchmark</a>
+  <a href="#video">Video</a>
+  <a href="#harga">Berita harga</a>
+  <a href="#laporan">Laporan implementasi</a>
+  <a href="#artikel">Artikel informasi</a>
+  <h2>Panel (Staff / Owner)</h2>
+  <a href="#panel-login">Login panel</a>
+  <a href="#dashboard">Dashboard owner</a>
+  <a href="#pos">POS kasir</a>
+  <a href="#pesanan">Pesanan</a>
+  <a href="#detail-pesanan">Detail pesanan</a>
+  <a href="#inventaris">Inventaris</a>
+  <a href="#preset">Preset</a>
+  <a href="#pembelian">Pembelian</a>
+  <a href="#pelanggan">Pelanggan</a>
+  <a href="#detail-pelanggan">Detail pelanggan</a>
+  <a href="#laporan-panel">Laporan panel</a>
+  <a href="#keamanan">Keamanan</a>
+  <a href="#label">Label pengiriman</a>
+</nav>
+
+<main>
+  <div class="legend">
+    <span><b>Keterangan:</b></span>
+    <span>Garis putus = gambar</span>
+    <span>Garis penuh = kartu/panel</span>
+    <span>Bar abu = teks</span>
+    <span>Tombol gelap = aksi utama</span>
+  </div>
+
+  <!-- ================= TOKO ================= -->
+  <section class="frame" id="beranda">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/</span><h3>Beranda</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><span class="tiny"><b>JuraganPC</b></span><div class="navline"><span class="on">Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Masuk</span></div>
+      <div class="hero" style="margin-top:12px">
+        <div>
+          <span class="pill">Harga komponen 2026</span>
+          <div class="line dark" style="height:22px;width:85%;margin:10px 0"></div>
+          <div class="line dark" style="height:22px;width:65%"></div>
+          <div class="line w80" style="margin-top:12px"></div>
+          <div class="line w60"></div>
+          <div class="row" style="margin-top:12px"><span class="btn">Mulai simulasi →</span><span class="btn ghost">Lihat katalog</span><span class="btn ghost">Konsultasi WhatsApp</span></div>
+          <div class="row" style="margin-top:14px"><span class="tiny">316+<br>Komponen nyata</span><span class="tiny">78+<br>Merek resmi</span><span class="tiny">4<br>Tier rakitan</span></div>
+        </div>
+        <div>
+          <div class="img tall">gambar PC hero</div>
+          <div class="between" style="margin-top:6px"><span class="tiny">Sultan build · RTX 5090</span><span class="tiny">Rp 84,7 jt</span></div>
+        </div>
+      </div>
+      <div class="sep"></div>
+      <div class="between"><div><span class="pill">Preset terkurasi</span><div class="line dark w60" style="margin-top:8px"></div><div class="line w80"></div></div><span class="tiny">Rakit dari nol →</span></div>
+      <div class="grid g4" style="margin-top:10px">
+        <div class="card"><div class="img wide">preset low</div><div class="line w40"></div><div class="line w80"></div><div class="between"><span class="tiny">8 komponen</span><span class="tiny">Rp 10,9 jt</span></div></div>
+        <div class="card"><div class="img wide">preset mid</div><div class="line w40"></div><div class="line w80"></div><div class="between"><span class="tiny">8 komponen</span><span class="tiny">Rp 19,9 jt</span></div></div>
+        <div class="card"><div class="img wide">preset high</div><div class="line w40"></div><div class="line w80"></div><div class="between"><span class="tiny">8 komponen</span><span class="tiny">Rp 36,1 jt</span></div></div>
+        <div class="card"><div class="img wide">preset sultan</div><div class="line w40"></div><div class="line w80"></div><div class="between"><span class="tiny">8 komponen</span><span class="tiny">Rp 84,7 jt</span></div></div>
+      </div>
+      <div class="sep"></div>
+      <div class="hero">
+        <div><span class="pill">Simulator cerdas</span><div class="line dark w80" style="margin-top:8px"></div><div class="line w80"></div><div class="line w60"></div><span class="btn" style="margin-top:10px">Coba simulator →</span></div>
+        <div class="grid g3"><div class="box">CPU</div><div class="box">VGA</div><div class="box">Socket</div><div class="box">RAM</div><div class="box">PSU</div><div class="box">Casing</div></div>
+      </div>
+      <div class="sep"></div>
+      <div class="line dark w40"></div>
+      <div class="grid g4" style="margin-top:8px">
+        <div class="box">CPU · INTI</div><div class="box">Motherboard · INTI</div><div class="box">RAM · INTI</div><div class="box">VGA · INTI</div>
+        <div class="box">SSD 1 · PENYIMPANAN</div><div class="box">SSD 2 · PENYIMPANAN</div><div class="box">PSU · INTI</div><div class="box">Casing · CASING</div>
+      </div>
+      <div class="sep"></div>
+      <div class="grid g3">
+        <div class="card"><div class="line dark w60"></div><div class="line w80"></div><div class="line w60"></div><span class="tiny">Mulai rakit →</span></div>
+        <div class="card"><div class="line dark w60"></div><div class="line w80"></div><div class="line w60"></div><span class="tiny">Lihat katalog →</span></div>
+        <div class="card"><div class="line dark w60"></div><div class="line w80"></div><div class="line w60"></div><span class="tiny">Masuk akun →</span></div>
+      </div>
+      <div class="sep"></div>
+      <div class="grid g3">
+        <div class="card"><div class="tiny">★★★★★</div><div class="line w80"></div><div class="line w60"></div><div class="tiny">Rina K. · High End AM5</div></div>
+        <div class="card"><div class="tiny">★★★★★</div><div class="line w80"></div><div class="line w60"></div><div class="tiny">Andi P. · Low End Esports</div></div>
+        <div class="card"><div class="tiny">★★★★★</div><div class="line w80"></div><div class="line w60"></div><div class="tiny">Dimas S. · Sultan 4K</div></div>
+      </div>
+      <div class="sep"></div>
+      <div class="box" style="padding:14px"><div class="line dark w40"></div><div class="line w60"></div><span class="btn" style="margin-top:8px">Chat WhatsApp</span> <span class="btn ghost">Lihat preset mid end</span></div>
+      <div class="sep"></div>
+      <div class="grid g4"><div class="tiny">JuraganPC</div><div class="tiny">Toko<br>Katalog · Rakit · Preset · Wishlist · Laporan</div><div class="tiny">Bantuan<br>FAQ · Garansi · Pengiriman · Panduan · Masuk</div><div class="tiny">Newsletter [ ]<br>© 2026 JuraganPC</div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="katalog">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/katalog</span><h3>Katalog komponen</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span class="on">Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Masuk</span></div>
+      <div style="margin-top:12px"><span class="pill">Katalog 2026</span><div class="line dark w40" style="height:16px;margin-top:8px"></div><div class="line w60"></div></div>
+      <div class="bar" style="height:auto;padding:8px;margin-top:10px;gap:6px"><div class="field" style="flex:1.4">Cari model atau merek...</div><div class="field" style="flex:1">Semua kategori ▾</div><div class="field" style="flex:1">Semua merek ▾</div><div class="field" style="flex:1">Semua harga ▾</div><div class="field" style="width:90px">Stok ▾</div><span class="btn">Cari</span></div>
+      <div class="row" style="margin-top:8px;flex-wrap:wrap"><span class="pill dark">Semua</span><span class="pill">CPU</span><span class="pill">Motherboard</span><span class="pill">RAM</span><span class="pill">VGA</span><span class="pill">SSD</span><span class="pill">PSU</span><span class="pill">Casing</span><span class="pill">Cooling</span><span class="pill">Monitor</span></div>
+      <div class="tiny" style="margin-top:8px">Menampilkan 24 dari 316 komponen</div>
+      <div class="grid g4" style="margin-top:8px">
+        <div class="card"><div class="img wide">foto · tier</div><div class="tiny">AMD</div><div class="line w60 dark"></div><div class="line w40"></div><div class="tiny">Rp 1.250.000</div><div class="row"><span class="tiny">Detail →</span><span class="tiny">Banding</span><span class="btn sm">+</span><span class="btn sm ghost">Beli</span></div></div>
+        <div class="card"><div class="img wide">foto · tier</div><div class="tiny">ASUS</div><div class="line w60 dark"></div><div class="line w40"></div><div class="tiny">Rp 2.450.000</div><div class="row"><span class="tiny">Detail →</span><span class="tiny">Banding</span><span class="btn sm">+</span><span class="btn sm ghost">Beli</span></div></div>
+        <div class="card"><div class="img wide">foto · tier</div><div class="tiny">Kingston</div><div class="line w60 dark"></div><div class="line w40"></div><div class="tiny">Rp 850.000</div><div class="row"><span class="tiny">Detail →</span><span class="tiny">Banding</span><span class="btn sm">+</span><span class="btn sm ghost">Beli</span></div></div>
+        <div class="card"><div class="img wide">foto · tier</div><div class="tiny">Corsair</div><div class="line w60 dark"></div><div class="line w40"></div><div class="tiny">Rp 1.650.000</div><div class="row"><span class="tiny">Detail →</span><span class="tiny">Banding</span><span class="btn sm">+</span><span class="btn sm ghost">Beli</span></div></div>
+      </div>
+      <div class="row" style="justify-content:center;margin-top:10px"><span class="btn ghost sm">Sebelumnya</span><span class="pill dark">1</span><span class="pill">2</span><span class="pill">3</span><span class="btn ghost sm">Berikutnya</span></div>
+    </div>
+  </section>
+
+  <section class="frame" id="produk">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/produk/[id]</span><h3>Detail produk</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span class="on">Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Masuk</span></div>
+      <div class="tiny" style="margin-top:10px">Home / Processor (CPU) / Ryzen 5 5500</div>
+      <div class="grid g2-1" style="margin-top:8px">
+        <div>
+          <div class="img tall" style="height:230px">gambar produk besar</div>
+          <div class="tiny" style="margin-top:4px">Kredit foto · IMAGE-CREDITS.md</div>
+        </div>
+        <div>
+          <span class="pill">LOW END</span>
+          <div class="line dark w80" style="height:18px;margin-top:8px"></div>
+          <div class="tiny">PROCESSOR (CPU) · AMD</div>
+          <div class="line dark w40" style="height:20px;margin-top:8px"></div>
+          <div class="tiny">Stok 11</div>
+          <div class="tiny" style="margin-top:6px">Butuh motherboard socket AM4.</div>
+          <div class="row" style="margin-top:10px"><span class="btn">Tambah ke keranjang</span><span class="btn ghost">Beli sekarang</span></div>
+          <div class="row" style="margin-top:6px"><span class="btn ghost sm">Simpan ke wishlist</span><span class="btn ghost sm">Bandingkan produk</span></div>
+          <div class="sep"></div>
+          <div class="tiny">TIER · Low end &nbsp; KODE · 5-5500</div>
+        </div>
+      </div>
+      <div class="sep"></div>
+      <div class="line dark w40"></div>
+      <table class="table" style="margin-top:6px">
+        <tr><th>Spesifikasi</th><th>Nilai</th></tr>
+        <tr><td>Socket</td><td>AM4</td></tr><tr><td>TDP</td><td>65</td></tr><tr><td>Core</td><td>6</td></tr><tr><td>Thread</td><td>12</td></tr><tr><td>Boost clock</td><td>4.2 GHz</td></tr>
+      </table>
+      <div class="sep"></div>
+      <div class="line dark w40"></div>
+      <div class="grid g4" style="margin-top:8px">
+        <div class="card"><div class="img wide">foto</div><div class="line w60"></div><div class="tiny">Rp 1.350.000</div></div>
+        <div class="card"><div class="img wide">foto</div><div class="line w60"></div><div class="tiny">Rp 1.450.000</div></div>
+        <div class="card"><div class="img wide">foto</div><div class="line w60"></div><div class="tiny">Rp 950.000</div></div>
+        <div class="card"><div class="img wide">foto</div><div class="line w60"></div><div class="tiny">Rp 1.650.000</div></div>
+      </div>
+      <div class="box" style="margin-top:10px">Semua komponen dicek kompatibel di simulator. Garansi dan RMA mengikuti distributor resmi. <span class="btn sm">Buka simulator</span></div>
+    </div>
+  </section>
+
+  <section class="frame" id="rakit">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/rakit</span><h3>Simulator rakit</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span class="on">Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <div class="between" style="margin-top:10px"><div><span class="pill">Simulator 2026</span><div class="line dark w60" style="height:16px;margin-top:6px"></div><div class="line w80"></div></div><div class="box">316 komponen tersedia<br>Harga pasar 2026</div></div>
+      <div class="box" style="margin-top:10px"><b class="tiny">Rekomendasi preset menurut budget</b><div class="row" style="margin-top:6px;flex-wrap:wrap"><span class="box">Rp 8 jt<br>Low End</span><span class="box">Rp 12 jt<br>Low End+</span><span class="box">Rp 16 jt<br>Mid End</span><span class="box">Rp 22 jt<br>Mid End+</span><span class="box">Rp 30 jt<br>High End</span></div></div>
+      <div class="grid" style="grid-template-columns:1fr 360px;margin-top:10px">
+        <div>
+          <div class="bar" style="height:auto;padding:8px;gap:6px;flex-wrap:wrap"><span class="tiny">Muat preset</span><span class="pill">Low</span><span class="pill">Mid</span><span class="pill">High</span><span class="pill">Sultan</span><span class="tiny" style="margin-left:auto">Reset</span></div>
+          <div class="card" style="margin-top:8px">
+            <div class="between"><span class="tiny"><b>CPU</b> · socket AM4</span><span class="tiny">Ganti</span></div>
+            <div class="row" style="margin-top:6px"><span class="btn ghost sm">Pilih komponen</span><span class="tiny">AMD Ryzen 5 5500 · Rp 1.250.000</span></div>
+          </div>
+          <div class="card" style="margin-top:6px"><div class="between"><span class="tiny"><b>Motherboard</b></span><span class="tiny">Ganti</span></div></div>
+          <div class="card" style="margin-top:6px"><div class="between"><span class="tiny"><b>RAM</b></span><span class="tiny">Ganti</span></div></div>
+          <div class="card" style="margin-top:6px"><div class="between"><span class="tiny"><b>VGA</b></span><span class="tiny">Ganti</span></div></div>
+          <div class="card" style="margin-top:6px"><div class="between"><span class="tiny"><b>SSD 1</b></span><span class="tiny">Ganti</span></div></div>
+          <div class="card" style="margin-top:6px"><div class="between"><span class="tiny"><b>PSU</b></span><span class="tiny">Ganti</span></div></div>
+          <div class="card" style="margin-top:6px"><div class="between"><span class="tiny"><b>Casing</b></span><span class="tiny">Ganti</span></div></div>
+          <div class="card" style="margin-top:6px"><div class="between"><span class="tiny"><b>Pendingin</b></span><span class="tiny">Ganti</span></div></div>
+        </div>
+        <div>
+          <div class="card">
+            <div class="between"><span class="tiny"><b>Ringkasan</b></span><span class="pill">Kompatibel</span></div>
+            <div class="tiny" style="margin-top:6px">Socket AM4 · DDR4 · 650W</div>
+            <div class="box" style="margin-top:6px">Rekomendasi upgrade<br><span class="tiny">Naik dari Rp 1.250.000 · +Rp 400.000 [Pakai]</span></div>
+            <div class="sep"></div>
+            <div class="between"><span class="tiny">Total 2026</span><span class="tiny"><b>Rp 12.450.000</b></span></div>
+            <div class="label">Nama rakitan</div><div class="field">Rakitan Saya</div>
+            <div class="btn" style="width:100%;margin-top:8px">Checkout rakitan</div>
+            <div class="btn ghost" style="width:100%;margin-top:5px">Simpan ke akun</div>
+            <div class="btn ghost" style="width:100%;margin-top:5px">Bagikan tautan build</div>
+            <div class="btn ghost" style="width:100%;margin-top:5px">Ekspor PDF</div>
+            <div class="sep"></div>
+            <div class="tiny">Tier komponen: Low end · Mid end</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="banding-build">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/rakit/bandingkan</span><h3>Bandingkan dua build</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span class="on">Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Masuk</span></div>
+      <div class="row" style="margin-top:12px"><span class="pill">Pembanding build</span></div>
+      <div class="line dark w40" style="height:18px;margin-top:8px"></div>
+      <div class="line w60"></div>
+      <div class="bar" style="height:auto;padding:8px;margin-top:10px;gap:8px"><span class="tiny">Build A ▾</span><div class="field" style="width:160px">Low End Starter</div><span class="tiny">Build B ▾</span><div class="field" style="width:160px">High End Performance</div><span class="btn">Bandingkan</span><span class="tiny">Kembali ke simulator</span></div>
+      <table class="table" style="margin-top:10px">
+        <tr><th>Komponen</th><th>Low End Starter</th><th>High End Performance</th></tr>
+        <tr><td>Processor</td><td>Ryzen 5 5600 · Rp 1,6 jt</td><td>Ryzen 7 9700X · Rp 6,2 jt</td></tr>
+        <tr><td>Motherboard</td><td>B550M · Rp 1,4 jt</td><td>B650E · Rp 3,4 jt</td></tr>
+        <tr><td>RAM</td><td>16GB DDR4</td><td>32GB DDR5</td></tr>
+        <tr><td>VGA</td><td>RX 7600</td><td>RTX 5070 Ti</td></tr>
+        <tr><td>Perkiraan daya</td><td>420 W</td><td>680 W</td></tr>
+        <tr><td><b>Total</b></td><td><b>Rp 10,9 jt</b></td><td><b>Rp 36,1 jt</b></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="frame" id="ekspor">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/rakit/ekspor</span><h3>Ekspor rakitan (cetak/PDF)</h3></div>
+    <div class="screen">
+      <div class="between"><span class="tiny">← Kembali ke simulator</span><span class="btn sm">Cetak / simpan PDF</span></div>
+      <div class="card" style="max-width:620px;margin:10px auto;background:#fff">
+        <div class="between"><div><b>JuraganPC</b><div class="tiny">Daftar rakitan · Rakitan Saya</div></div><div class="tiny">12 Desember 2026</div></div>
+        <table class="table" style="margin-top:8px"><tr><th>Komponen</th><th>Model</th><th>Harga</th></tr><tr><td>cpu</td><td>AMD Ryzen 5 5500</td><td>Rp 1.250.000</td></tr><tr><td>gpu</td><td>Radeon RX 7600</td><td>Rp 4.500.000</td></tr><tr><td>ram</td><td>Fury Beast 16GB</td><td>Rp 750.000</td></tr></table>
+        <div class="between" style="margin-top:8px"><b>Total</b><b>Rp 12.450.000</b></div>
+        <div class="tiny" style="margin-top:6px">Harga 2026 termasuk PPN. Belum termasuk ongkir.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="bandingkan">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/bandingkan</span><h3>Bandingkan komponen</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Masuk</span></div>
+      <span class="pill" style="margin-top:10px;display:inline-block">Pembanding</span>
+      <div class="line dark w40" style="height:18px;margin-top:8px"></div>
+      <div class="line w60"></div>
+      <div class="bar" style="height:auto;padding:8px;margin-top:10px"><span class="tiny">Tambah produk ▾</span><span class="field" style="flex:1">Pilih produk</span><span class="btn sm">Tambah</span></div>
+      <table class="table" style="margin-top:10px">
+        <tr><th>Produk</th><th>AMD Ryzen 5 5500</th><th>Intel Core i5-12400F</th><th>—</th></tr>
+        <tr><td>Foto</td><td>[gambar]</td><td>[gambar]</td><td>—</td></tr>
+        <tr><td>Harga</td><td>Rp 1.250.000</td><td>Rp 1.450.000</td><td>—</td></tr>
+        <tr><td>Kategori</td><td>CPU</td><td>CPU</td><td>—</td></tr>
+        <tr><td>Tier</td><td>Low end</td><td>Low end</td><td>—</td></tr>
+        <tr><td>Stok</td><td>11</td><td>9</td><td>—</td></tr>
+        <tr><td>Socket</td><td>AM4</td><td>LGA1700</td><td>—</td></tr>
+        <tr><td>Core</td><td>6</td><td>6</td><td>—</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="frame" id="checkout">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/checkout</span><h3>Checkout (wajib login)</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <span class="pill" style="margin-top:10px;display:inline-block">Langkah terakhir</span>
+      <div class="line dark w40" style="height:18px;margin-top:8px"></div>
+      <div class="tiny">Masuk sebagai Budi Santoso. Periksa rakitan, isi data, lalu pilih tunai atau transfer.</div>
+      <div class="grid g2-1" style="margin-top:10px">
+        <div>
+          <div class="card"><b class="tiny">Data pengiriman</b><div class="label">Nama lengkap</div><div class="field">Budi Santoso</div><div class="label">Telepon</div><div class="field">0812...</div><div class="label">Alamat</div><div class="field area">Alamat lengkap</div><div class="row"><div style="flex:1"><div class="label">Kota</div><div class="field">Jakarta</div></div><div style="flex:1"><div class="label">Kode pos</div><div class="field">12345</div></div></div></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Metode pengiriman</b><div class="row" style="margin-top:6px"><span class="pill dark">Reguler</span><span class="pill">Kargo</span><span class="tiny" style="margin-left:auto">Ongkir otomatis</span></div></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Pembayaran</b><div class="row" style="margin-top:6px"><span class="pill dark">Tunai di toko</span><span class="pill">Transfer</span><span class="pill">Midtrans</span></div></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Item rakitan</b><table class="table"><tr><td>AMD Ryzen 5 5500</td><td>1×</td><td>Rp 1.250.000</td></tr><tr><td>Radeon RX 7600</td><td>1×</td><td>Rp 4.500.000</td></tr></table></div>
+        </div>
+        <div>
+          <div class="card"><b class="tiny">Ringkasan pesanan</b><div class="between"><span class="tiny">Subtotal</span><span class="tiny">Rp 12.450.000</span></div><div class="between"><span class="tiny">Diskon</span><span class="tiny">-</span></div><div class="label">Kode kupon</div><div class="row"><div class="field" style="flex:1">HEMAT10</div><span class="btn ghost sm">Gunakan</span></div><div class="between" style="margin-top:6px"><span class="tiny">Ongkir</span><span class="tiny">Rp 25.000</span></div><div class="between"><span class="tiny">Pajak 11%</span><span class="tiny">Rp 1.369.500</span></div><div class="sep"></div><div class="between"><b class="tiny">Total</b><b class="tiny">Rp 13.844.500</b></div><div class="btn" style="width:100%;margin-top:8px">Konfirmasi pesanan</div><div class="tiny" style="margin-top:4px">Estimasi cicilan 3/6/12 bulan</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="pembayaran">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/pembayaran/mock/[code]</span><h3>Pembayaran</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <div class="card" style="max-width:420px;margin:14px auto">
+        <span class="pill">Pembayaran</span>
+        <div class="line dark w60" style="height:16px;margin-top:8px"></div>
+        <div class="tiny">Pesanan JP-2026-0011. Pilih QRIS atau virtual account.</div>
+        <div class="grid g2" style="margin-top:8px"><span class="btn ghost">QRIS</span><span class="btn ghost">Virtual account</span></div>
+        <div class="label">Bank virtual account</div><div class="field">BCA ▾</div>
+        <div class="img" style="height:150px;margin-top:8px">QR code / nomor VA</div>
+        <div class="box" style="margin-top:6px">Pindai dengan aplikasi pembayaran.</div>
+        <div class="btn" style="width:100%;margin-top:8px">Simulasikan pembayaran lunas</div>
+        <div class="tiny" style="text-align:center;margin-top:4px">QRIS dan VA asli lewat Midtrans.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="login">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/login</span><h3>Masuk customer</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Masuk</span></div>
+      <div class="card" style="max-width:400px;margin:18px auto">
+        <div style="text-align:center"><div class="logo" style="margin:0 auto"></div><b>Masuk ke JuraganPC</b><div class="tiny">Simpan rakitan, checkout, dan pantau pesanan.</div></div>
+        <div class="label">Email</div><div class="field">nama@email.com</div>
+        <div class="label">Kata sandi</div><div class="field">••••••••</div>
+        <div class="row"><span class="tiny">Ingat saya</span><span class="tiny" style="margin-left:auto">Lupa kata sandi?</span></div>
+        <div class="btn" style="width:100%;margin-top:8px">Masuk</div>
+        <div class="btn ghost" style="width:100%;margin-top:5px">Masuk dengan Google</div>
+        <div class="tiny" style="text-align:center;margin-top:6px">Belum punya akun? Daftar sekarang</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="daftar">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/daftar</span><h3>Daftar akun (3 langkah)</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Masuk</span></div>
+      <div class="card" style="max-width:420px;margin:18px auto">
+        <div class="row"><span class="pill dark">1 Email</span><span class="pill">2 Kode</span><span class="pill">3 Sandi</span></div>
+        <div class="line dark w60" style="margin-top:10px"></div>
+        <div class="label">Nama</div><div class="field">Nama lengkap</div>
+        <div class="label">Email</div><div class="field">nama@email.com</div>
+        <div class="btn" style="width:100%;margin-top:8px">Kirim kode</div>
+        <div class="sep"></div>
+        <div class="tiny">Langkah kode: 6 kotak input OTP + tombol Kirim ulang.</div>
+        <div class="tiny">Langkah sandi: kata sandi + konfirmasi + tombol Buat akun.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="lupa">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/lupa-sandi</span><h3>Lupa kata sandi</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Masuk</span></div>
+      <div class="card" style="max-width:400px;margin:18px auto">
+        <b>Atur ulang kata sandi</b><div class="tiny">Masukkan email, kode OTP, lalu sandi baru.</div>
+        <div class="label">Email</div><div class="field">nama@email.com</div>
+        <div class="btn" style="width:100%;margin-top:8px">Kirim kode</div>
+        <div class="label">Kode verifikasi</div><div class="field">6 digit</div>
+        <div class="label">Kata sandi baru</div><div class="field">••••••••</div>
+        <div class="btn" style="width:100%;margin-top:8px">Simpan kata sandi baru</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="akun">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/akun</span><h3>Akun customer</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun Saya</span></div>
+      <div class="between" style="margin-top:12px"><div class="row"><div class="box" style="width:44px;height:44px;border-radius:10px;display:grid;place-items:center">B</div><div><span class="pill">Customer</span><div class="line dark w40"></div><div class="tiny">budi@demo.juraganpc.id</div></div></div><span class="btn ghost sm">Keluar</span></div>
+      <div class="grid g3" style="margin-top:10px"><div class="kpi"><span class="tiny">Rakitan tersimpan</span><b>1</b></div><div class="kpi"><span class="tiny">Pesanan</span><b>4</b></div><div class="kpi"><span class="tiny">Total belanja</span><b>Rp 18,2 jt</b></div></div>
+      <div class="card" style="margin-top:10px"><div class="between"><b class="tiny">Notifikasi</b><span class="tiny">6 terbaru</span></div><div class="tiny" style="margin-top:4px">JP-2026-0010 · Dikirim · 12/12/2026 09.00</div><div class="tiny">JP-2026-0009 · Dibayar · 11/12/2026 14.20</div><div class="tiny">JP-2026-0008 · Selesai · 10/12/2026 11.05</div></div>
+      <div class="grid g2" style="margin-top:10px">
+        <div class="card"><div class="between"><b class="tiny">Rakitan tersimpan</b><span class="tiny">Rakit baru</span></div><div class="tiny" style="margin-top:6px">Rencana Sultan 2026<br>8 komponen · Rp 84,7 jt</div><div class="row"><span class="btn ghost sm">Ubah nama</span><span class="btn ghost sm">Duplikat</span><span class="btn ghost sm">Hapus</span></div></div>
+        <div class="card"><div class="between"><b class="tiny">Riwayat pesanan</b><span class="tiny">4 pesanan</span></div><table class="table"><tr><td>JP-2026-0010</td><td>Dikirim</td><td>Rp 4,2 jt</td></tr><tr><td>JP-2026-0009</td><td>Dibayar</td><td>Rp 6,1 jt</td></tr><tr><td>JP-2026-0008</td><td>Selesai</td><td>Rp 7,9 jt</td></tr></table></div>
+      </div>
+      <div class="card" style="margin-top:10px"><b class="tiny">Ubah kata sandi</b><div class="row" style="margin-top:6px"><div class="field" style="flex:1">Sandi saat ini</div><div class="field" style="flex:1">Sandi baru</div><span class="btn sm">Simpan</span></div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="wishlist">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/wishlist</span><h3>Wishlist</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <span class="pill" style="margin-top:10px;display:inline-block">Wishlist</span>
+      <div class="line dark w40" style="height:16px;margin-top:8px"></div>
+      <div class="tiny">Disimpan di browser ini. Tanpa akun.</div>
+      <div class="grid g4" style="margin-top:10px">
+        <div class="card"><div class="img wide">foto</div><div class="tiny">ASUS</div><div class="line w60"></div><div class="between"><span class="tiny">Rp 2.450.000</span><span class="tiny">Hapus</span></div></div>
+        <div class="card"><div class="img wide">foto</div><div class="tiny">Corsair</div><div class="line w60"></div><div class="between"><span class="tiny">Rp 1.650.000</span><span class="tiny">Hapus</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="informasi">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/informasi</span><h3>Informasi (indeks)</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span class="on">Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <span class="pill" style="margin-top:10px;display:inline-block">Informasi</span>
+      <div class="line dark w50" style="height:16px;margin-top:8px"></div>
+      <div class="line w80"></div>
+      <div class="grid g2" style="margin-top:10px">
+        <div class="card"><b class="tiny">Benchmark estimasi</b><div class="line w80"></div><div class="tiny">Perkiraan skor CPU dan GPU.</div></div>
+        <div class="card"><b class="tiny">Komparasi komponen</b><div class="line w80"></div><div class="tiny">Bandingkan sampai tiga produk.</div></div>
+        <div class="card"><b class="tiny">Video panduan</b><div class="line w80"></div><div class="tiny">Panduan rakit dan ulasan.</div></div>
+        <div class="card"><b class="tiny">Berita harga</b><div class="line w80"></div><div class="tiny">Harga termurah, median, tertinggi.</div></div>
+      </div>
+      <div class="sep"></div>
+      <div class="line dark w30"></div>
+      <div class="row" style="flex-wrap:wrap;margin-top:6px"><span class="pill">Pertanyaan umum</span><span class="pill">Panduan rakit</span><span class="pill">Garansi</span><span class="pill">RMA</span><span class="pill">Pengiriman</span><span class="pill">Cicilan</span><span class="pill">Glosarium</span><span class="pill">Blog</span></div>
+    </div>
+  </section>
+
+  <section class="frame" id="benchmark">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/informasi/benchmark</span><h3>Benchmark estimasi</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span class="on">Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <span class="pill" style="margin-top:10px;display:inline-block">Estimasi</span>
+      <div class="line dark w50" style="height:16px;margin-top:8px"></div>
+      <div class="tiny">Skor dari spesifikasi katalog, bukan hasil pengujian.</div>
+      <div class="card" style="margin-top:10px"><div class="between"><b class="tiny">Prosesor (CPU)</b><span class="tiny">Core, thread, boost</span></div>
+        <table class="table"><tr><th>#</th><th>Produk</th><th>Skor</th><th>Harga</th></tr>
+        <tr><td>1</td><td>Ryzen 9 9950X3D</td><td>32.400 █████</td><td>Rp 12,5 jt</td></tr>
+        <tr><td>2</td><td>Core Ultra 9 285K</td><td>30.100 ████</td><td>Rp 11,2 jt</td></tr>
+        <tr><td>3</td><td>Ryzen 7 9700X</td><td>24.800 ███</td><td>Rp 6,2 jt</td></tr></table>
+      </div>
+      <div class="card" style="margin-top:10px"><div class="between"><b class="tiny">Kartu grafis (GPU)</b><span class="tiny">VRAM, tier, TDP</span></div>
+        <table class="table"><tr><th>#</th><th>Produk</th><th>Skor</th><th>Harga</th></tr><tr><td>1</td><td>RTX 5090</td><td>38.500 █████</td><td>Rp 32 jt</td></tr><tr><td>2</td><td>RTX 5070 Ti</td><td>24.600 ███</td><td>Rp 13,4 jt</td></tr></table>
+      </div>
+      <div class="box" style="margin-top:10px"><b class="tiny">Cara membaca</b><div class="tiny">Skor CPU memakai core, thread, boost. Skor GPU memakai VRAM, tier, TDP. Hasil nyata bisa berbeda.</div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="video">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/informasi/video</span><h3>Video panduan</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span class="on">Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <span class="pill" style="margin-top:10px;display:inline-block">Video</span>
+      <div class="line dark w40" style="height:16px;margin-top:8px"></div>
+      <div class="tiny">Video dibuka di YouTube di tab baru.</div>
+      <div class="line dark w30" style="margin-top:12px"></div>
+      <div class="grid g3" style="margin-top:6px">
+        <div class="card"><b class="tiny">Cara merakit PC dari nol</b><div class="tiny">Buka pencarian YouTube ↗</div></div>
+        <div class="card"><b class="tiny">Memilih PSU yang aman</b><div class="tiny">Buka pencarian YouTube ↗</div></div>
+        <div class="card"><b class="tiny">Pasang thermal paste</b><div class="tiny">Buka pencarian YouTube ↗</div></div>
+        <div class="card"><b class="tiny">Cek suhu dan airflow</b><div class="tiny">Buka pencarian YouTube ↗</div></div>
+        <div class="card"><b class="tiny">Aktifkan XMP / EXPO</b><div class="tiny">Buka pencarian YouTube ↗</div></div>
+        <div class="card"><b class="tiny">Upgrade SSD NVMe</b><div class="tiny">Buka pencarian YouTube ↗</div></div>
+      </div>
+      <div class="line dark w30" style="margin-top:12px"></div>
+      <div class="grid g2" style="margin-top:6px"><div class="card"><b class="tiny">Low End Starter</b><div class="tiny">Ulasan preset ↗</div></div><div class="card"><b class="tiny">Mid End Sweet Spot</b><div class="tiny">Ulasan preset ↗</div></div><div class="card"><b class="tiny">High End Performance</b><div class="tiny">Ulasan preset ↗</div></div><div class="card"><b class="tiny">Sultan Ultimate</b><div class="tiny">Ulasan preset ↗</div></div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="harga">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/informasi/berita-harga</span><h3>Berita harga</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span class="on">Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <span class="pill" style="margin-top:10px;display:inline-block">Harga</span>
+      <div class="line dark w40" style="height:16px;margin-top:8px"></div>
+      <div class="tiny">Harga dicatat otomatis sekali sehari dan saat harga diubah.</div>
+      <div class="grid g4" style="margin-top:10px"><div class="kpi"><span class="tiny">Dipantau</span><b>316</b></div><div class="kpi"><span class="tiny">Naik</span><b>0</b></div><div class="kpi"><span class="tiny">Turun</span><b>0</b></div><div class="kpi"><span class="tiny">Tetap</span><b>316</b></div></div>
+      <div class="card" style="margin-top:10px"><div class="between"><b class="tiny">Perubahan harga terbaru</b><span class="tiny">Dibanding catatan sebelumnya</span></div><table class="table"><tr><th>Produk</th><th>Sebelumnya</th><th>Sekarang</th><th>Perubahan</th><th>Sejak</th></tr><tr><td>AMD Ryzen 5 5500</td><td>Rp 1.250.000</td><td>Rp 1.350.000</td><td>+8%</td><td>12/12/2026</td></tr></table></div>
+      <div class="grid g3" style="margin-top:10px"><div class="card"><b class="tiny">Processor (CPU)</b><div class="tiny">Termurah · Median · Tertinggi</div></div><div class="card"><b class="tiny">Kartu grafis (GPU)</b><div class="tiny">Termurah · Median · Tertinggi</div></div><div class="card"><b class="tiny">Memori RAM</b><div class="tiny">Termurah · Median · Tertinggi</div></div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="laporan">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/laporan</span><h3>Laporan implementasi (publik)</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span>Informasi</span><span class="on">Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <span class="pill" style="margin-top:10px;display:inline-block">Transparan</span>
+      <div class="line dark w50" style="height:16px;margin-top:8px"></div>
+      <div class="tiny">Status 250 fitur customer, owner, dan staff.</div>
+      <div class="card" style="margin-top:10px"><div class="row"><div class="box" style="width:32px;height:32px"></div><div><b class="tiny">Laporan otomatis</b><div class="tiny">Diperbarui 12 Desember 2026</div></div><span class="pill" style="margin-left:auto">94,4% selesai</span></div></div>
+      <div class="grid g4" style="margin-top:10px"><div class="kpi"><span class="tiny">Total fitur</span><b>250</b></div><div class="kpi"><span class="tiny">Selesai</span><b>236</b></div><div class="kpi"><span class="tiny">Sebagian</span><b>5</b></div><div class="kpi"><span class="tiny">Belum</span><b>9</b></div></div>
+      <div class="card" style="margin-top:10px"><div class="tiny">Progres keseluruhan ████████ 236/250</div></div>
+      <div class="grid g2" style="margin-top:10px">
+        <div class="card"><b class="tiny">Customer</b><div class="tiny">Riwayat · 12/20</div><div class="tiny">Katalog · 18/20</div><div class="tiny">Checkout · 15/18</div></div>
+        <div class="card"><b class="tiny">Owner &amp; Staff</b><div class="tiny">Pesanan · 20/22</div><div class="tiny">Inventaris · 18/20</div><div class="tiny">Laporan · 12/15</div></div>
+      </div>
+      <div class="card" style="margin-top:10px"><b class="tiny">Daftar fitur Customer</b><div class="tiny">Riwayat → accordion per modul dengan status Selesai/Sebagian/Rencana.</div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="artikel">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/informasi/[slug]</span><h3>Artikel informasi</h3></div>
+    <div class="screen">
+      <div class="bar"><span class="logo"></span><div class="navline"><span>Beranda</span><span>Katalog</span><span>Rakit PC</span><span class="on">Informasi</span><span>Laporan</span></div><span class="search"></span><span class="pill">ID</span><span class="pill">EN</span><span class="btn sm">Akun</span></div>
+      <div style="max-width:640px;margin:12px auto"><span class="pill">Informasi</span><div class="line dark w70" style="height:18px;margin-top:8px"></div><div class="line w80"></div>
+        <div class="card" style="margin-top:10px"><div class="line dark w40"></div><div class="line w80"></div><div class="line w80"></div><div class="line w60"></div></div>
+        <div class="card" style="margin-top:8px"><div class="line dark w40"></div><div class="line w80"></div><div class="line w60"></div></div>
+        <div class="row" style="flex-wrap:wrap;margin-top:10px"><span class="pill">FAQ</span><span class="pill">Garansi</span><span class="pill">RMA</span><span class="pill">Pengiriman</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PANEL ================= -->
+  <section class="frame" id="panel-login">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/panel/login</span><h3>Login panel staff/owner</h3></div>
+    <div class="screen" style="background:#071426">
+      <div class="card" style="max-width:400px;margin:16px auto;background:#0d1421;border-color:#1f3b57;color:#e5e7eb">
+        <div style="text-align:center"><div class="logo" style="margin:0 auto;background:#38bdf8"></div><b>Panel JuraganPC</b><div class="tiny" style="color:#94a3b8">Khusus staff dan owner toko.</div></div>
+        <div class="label" style="color:#94a3b8">Email</div><div class="field" style="background:#0b1220;border-color:#1f3b57">staff@toko.id</div>
+        <div class="label" style="color:#94a3b8">Kata sandi</div><div class="field" style="background:#0b1220;border-color:#1f3b57">••••••••</div>
+        <div class="btn" style="width:100%;margin-top:8px;background:#38bdf8;border-color:#38bdf8;color:#04121f">Masuk panel</div>
+        <div class="sep" style="background:#1f3b57"></div>
+        <div class="row"><span class="btn ghost sm" style="background:transparent;color:#e5e7eb;border-color:#1f3b57">Masuk sebagai Staff (demo)</span><span class="btn ghost sm" style="background:transparent;color:#e5e7eb;border-color:#1f3b57">Owner (demo)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="dashboard">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin</span><h3>Dashboard owner</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="pill" style="background:#0d1421;color:#93c5fd;border-color:#1f3b57">Owner</span><span class="tiny" style="margin-left:auto;color:#94a3b8">Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span class="on">Dashboard</span><span>POS Kasir</span><span>Pesanan</span><span>Inventaris</span><span>Preset</span><span>Pembelian</span><span>Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="between"><div><div class="line dark w40" style="height:16px"></div><div class="tiny">Data langsung dari API · JSON store demo</div></div><span class="btn sm">Buka POS</span></div>
+      <div class="grid g4" style="margin-top:10px">
+        <div class="kpi"><span class="tiny">Total omzet</span><b>Rp 182 jt</b><span class="tiny">32 pesanan</span></div>
+        <div class="kpi"><span class="tiny">Omzet hari ini</span><b>Rp 12,4 jt</b><span class="tiny">4 transaksi · stok masuk</span></div>
+        <div class="kpi"><span class="tiny">Rata-rata transaksi</span><b>Rp 5,7 jt</b><span class="tiny">20 lunas</span></div>
+        <div class="kpi"><span class="tiny">Pelanggan</span><b>24</b><span class="tiny">8 transaksi POS</span></div>
+      </div>
+      <div class="card" style="margin-top:10px"><div class="between"><b class="tiny">Target omzet bulan ini</b><span class="tiny">Rp 38,5 jt / Rp 50 jt</span></div><div class="line" style="height:8px;background:#e5e7eb"><div class="line" style="width:77%;height:8px;background:#374151;margin:0"></div></div></div>
+      <div class="grid g2" style="margin-top:10px">
+        <div class="card"><b class="tiny">Omzet 7 hari</b><div class="row" style="align-items:flex-end;height:80px;gap:6px;margin-top:6px"><div class="area" style="width:100%;height:40%"></div><div class="area" style="width:100%;height:60%"></div><div class="area" style="width:100%;height:50%"></div><div class="area" style="width:100%;height:75%"></div><div class="area" style="width:100%;height:55%"></div><div class="area" style="width:100%;height:85%"></div><div class="area" style="width:100%;height:70%"></div></div></div>
+        <div class="card"><b class="tiny">Stok menipis</b><div class="tiny">Ryzen 5 5500 · 3 unit</div><div class="tiny">Fury Beast 16GB · 4 unit</div><div class="tiny">NV3 1TB · 2 unit</div></div>
+      </div>
+      <div class="grid g2" style="margin-top:10px">
+        <div class="card"><b class="tiny">Kinerja staff</b><table class="table"><tr><td>Sari</td><td>Rp 42 jt</td></tr><tr><td>Dewi</td><td>Rp 28 jt</td></tr></table></div>
+        <div class="card"><b class="tiny">Pesanan terbaru</b><table class="table"><tr><td>JP-0010</td><td>Budi</td><td>Dikirim</td><td>Rp 4,2 jt</td></tr><tr><td>JP-0009</td><td>Rina</td><td>Dibayar</td><td>Rp 6,1 jt</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="pos">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/pos</span><h3>POS kasir</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span class="on">POS Kasir</span><span>Pesanan</span><span>Inventaris</span><span>Preset</span><span>Pembelian</span><span>Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="between"><div><div class="line dark w30" style="height:16px"></div><div class="tiny">Transaksi tunai, stok berkurang otomatis, struk siap cetak.</div></div></div>
+      <div class="card" style="margin-top:8px"><div class="between"><b class="tiny">Transaksi POS hari ini</b><span class="tiny">3 transaksi · Rp 8,4 jt</span></div><div class="row" style="margin-top:5px"><span class="box" style="min-width:110px">JP-0010<br>09.12 · Budi<br>Rp 4,2 jt</span><span class="box" style="min-width:110px">JP-0011<br>10.05 · Walk-in<br>Rp 2,1 jt</span><span class="box" style="min-width:110px">JP-0012<br>11.40 · Rina<br>Rp 2,1 jt</span></div></div>
+      <div class="grid" style="grid-template-columns:1fr 340px;margin-top:10px">
+        <div class="card">
+          <div class="row"><span class="field" style="width:100px">Gudang ▾</span><span class="field" style="width:130px">Walk-in ▾</span><div class="field" style="flex:1">Cari produk...</div></div>
+          <div class="row" style="margin-top:6px"><div class="field" style="flex:1">Scan barcode / kode produk lalu Enter</div><span class="btn ghost sm">Tambah</span></div>
+          <div class="tiny" style="margin-top:8px">Favorit cepat</div>
+          <div class="row" style="flex-wrap:wrap;margin-top:4px"><span class="pill">Ryzen 5 5500</span><span class="pill">RX 7600</span><span class="pill">Fury 16GB</span><span class="pill">NV3 1TB</span></div>
+          <div class="row" style="flex-wrap:wrap;margin-top:8px"><span class="pill dark">Semua</span><span class="pill">CPU</span><span class="pill">GPU</span><span class="pill">Motherboard</span><span class="pill">RAM</span><span class="pill">SSD</span><span class="pill">Monitor</span></div>
+          <div class="grid g2" style="margin-top:8px">
+            <div class="box">AMD Ryzen 5 5500 · stok 11 · Rp 1.250.000</div><div class="box">ASUS RX 7600 · stok 6 · Rp 4.500.000</div>
+            <div class="box">Fury Beast 16GB · stok 9 · Rp 750.000</div><div class="box">Kingston NV3 1TB · stok 14 · Rp 850.000</div>
+            <div class="box">MSI B550M · stok 7 · Rp 1.400.000</div><div class="box">Corsair 650W · stok 5 · Rp 900.000</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="between"><b class="tiny">Keranjang</b><span class="tiny">Kosongkan</span></div>
+          <div class="box" style="margin-top:6px">AMD Ryzen 5 5500<br><span class="tiny">[-] 1 [+] · Rp 1.250.000 · Hapus</span></div>
+          <div class="box" style="margin-top:4px">RX 7600<br><span class="tiny">[-] 1 [+] · Rp 4.500.000 · Hapus</span></div>
+          <div class="sep"></div>
+          <div class="between"><span class="tiny">Subtotal</span><span class="tiny">Rp 5.750.000</span></div>
+          <div class="between"><span class="tiny">Diskon (Rp)</span><div class="field" style="width:80px">0</div></div>
+          <div class="between"><span class="tiny">Pajak 11%</span><span class="tiny">Rp 632.500</span></div>
+          <div class="between"><b class="tiny">Total</b><b class="tiny">Rp 6.382.500</b></div>
+          <div class="row" style="margin-top:6px"><span class="pill dark">Tunai</span><span class="pill">Midtrans</span></div>
+          <div class="label">Uang diterima</div><div class="field">0</div>
+          <div class="row" style="margin-top:4px"><span class="btn ghost sm">Uang pas</span><span class="btn ghost sm">Bulatkan 500rb</span><span class="btn ghost sm">1jt</span></div>
+          <div class="between" style="margin-top:6px"><span class="tiny">Kembalian</span><span class="tiny">Rp 0</span></div>
+          <div class="btn" style="width:100%;margin-top:8px">Bayar Rp 6.382.500</div>
+          <div class="btn ghost" style="width:100%;margin-top:4px">Tahan transaksi</div>
+          <div class="tiny" style="text-align:center;margin-top:4px">Kasir: Sari · F2 bayar · F4 tahan</div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:10px;max-width:340px;margin-left:auto"><div class="tiny">Struk (modal setelah bayar)</div><div class="tiny">JuraganPC · Struk pembayaran · kode · kasir · item · total · tunai · kembali · Cetak</div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="pesanan">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/pesanan</span><h3>Pesanan</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span class="on">Pesanan</span><span>Inventaris</span><span>Preset</span><span>Pembelian</span><span>Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="between"><div><div class="line dark w30" style="height:16px"></div><div class="tiny">32 pesanan dari kanal online dan POS. Refund mengembalikan stok otomatis.</div></div><div class="row"><span class="btn ghost sm">Ekspor CSV</span><div class="field" style="width:170px">Cari kode / nama</div><span class="btn ghost sm">Cari</span></div></div>
+      <div class="row" style="flex-wrap:wrap;margin-top:8px"><span class="pill dark">Semua</span><span class="pill">Arsip</span><span class="pill">Menunggu</span><span class="pill">Dibayar</span><span class="pill">Diproses</span><span class="pill">Dikirim</span><span class="pill">Selesai</span><span class="pill">Retur</span><span class="pill">Batal</span><span class="pill">Direfund</span></div>
+      <table class="table" style="margin-top:8px">
+        <tr><th>Kode</th><th>Pelanggan</th><th>Item</th><th>Kanal</th><th>Metode</th><th>Total</th><th>Gudang</th><th>Status</th><th>Waktu</th><th>Aksi</th></tr>
+        <tr><td>JP-2026-0010</td><td>Budi · 0812</td><td>Ryzen 5 5500 +1 lain · 2 unit</td><td>ONLINE</td><td>Midtrans</td><td>Rp 4,2 jt</td><td>Utama</td><td>[Dikirim ▾]</td><td>12/12 09.00</td><td>Invoice · WA · Label · Tunai · Kirim · Retur · Refund · Arsip</td></tr>
+        <tr><td>JP-2026-0009</td><td>Rina · 0813</td><td>RX 7600 · 1 unit</td><td>POS</td><td>Tunai</td><td>Rp 6,1 jt</td><td>Utama</td><td>[Dibayar ▾]</td><td>11/12 14.20</td><td>Invoice · WA · Label · Tunai · Kirim · Arsip</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="frame" id="detail-pesanan">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/pesanan/[code]</span><h3>Detail pesanan</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span class="on">Pesanan</span><span>Inventaris</span><span>Preset</span><span>Pembelian</span><span>Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="tiny">← Semua pesanan</div>
+      <div class="card" style="margin-top:6px"><div class="between"><div><div class="row"><b class="tiny">JP-2026-0010</b><span class="pill">Dikirim</span></div><div class="tiny">12/12/2026 09.00 · ONLINE · Midtrans · Gudang Utama</div></div><div class="row"><span class="btn ghost sm">Invoice</span><span class="btn ghost sm">WA</span><span class="btn ghost sm">Label</span><span class="btn ghost sm">Tunai</span><span class="btn ghost sm">Kirim</span><span class="btn ghost sm">Retur</span><span class="btn ghost sm">Refund</span></div></div></div>
+      <div class="grid g2-1" style="margin-top:10px">
+        <div>
+          <div class="card"><div class="between"><b class="tiny">Item pesanan</b><span class="tiny">2 jenis · 2 unit</span></div><table class="table"><tr><th>Produk</th><th>Harga</th><th>Qty</th><th>Subtotal</th></tr><tr><td>AMD Ryzen 5 5500</td><td>Rp 1.250.000</td><td>1</td><td>Rp 1.250.000</td></tr><tr><td>Radeon RX 7600</td><td>Rp 4.500.000</td><td>1</td><td>Rp 4.500.000</td></tr></table></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Rincian biaya</b><div class="between"><span class="tiny">Subtotal</span><span class="tiny">Rp 5.750.000</span></div><div class="between"><span class="tiny">Diskon</span><span class="tiny">-Rp 500.000</span></div><div class="between"><span class="tiny">Ongkir</span><span class="tiny">Rp 25.000</span></div><div class="between"><span class="tiny">Pajak 11%</span><span class="tiny">Rp 580.250</span></div><div class="sep"></div><div class="between"><b class="tiny">Total</b><b class="tiny">Rp 5.855.250</b></div><div class="tiny" style="margin-top:6px">Pembayaran: Midtrans · VA BCA 1234567890</div></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Riwayat status</b><div class="tiny">● Dibuat · 12/12 09.00 · sistem</div><div class="tiny">● Dibayar · 12/12 09.03 · Midtrans</div><div class="tiny">● Dikirim · 12/12 13.10 · Sari · JNE REG</div></div>
+        </div>
+        <div>
+          <div class="card"><b class="tiny">Pelanggan</b><div class="tiny">Budi Santoso<br>081234567890<br>budi@demo.juraganpc.id<br>Jl. Melati 12, Jakarta Selatan</div></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Pengiriman</b><div class="tiny">Kurir: JNE REG<br>Resi: JNE123456<br>Gudang: Utama<br>Kasir: Sari<br>Dibayar: 12/12 09.03</div></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Refund (bila ada)</b><div class="tiny">Rp 500.000 · alasan · oleh Owner</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="inventaris">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/inventaris</span><h3>Inventaris</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span>Pesanan</span><span class="on">Inventaris</span><span>Preset</span><span>Pembelian</span><span>Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="between"><div><div class="line dark w30" style="height:16px"></div><div class="tiny">Stok per gudang, harga, foto, dan opname.</div></div><div class="row"><span class="field" style="width:130px">Gudang Utama ▾</span><span class="btn ghost sm">Transfer stok</span></div></div>
+      <div class="card" style="margin-top:8px"><div class="between"><b class="tiny">Produk khusus</b><span class="btn ghost sm">Tambah produk</span></div><div class="tiny">0 produk tambahan di luar katalog bawaan.</div><div class="sep"></div><div class="tiny">Form: kategori · tier · merek · model · harga · stok awal · Simpan produk</div></div>
+      <div class="card" style="margin-top:8px"><div class="row"><div class="field" style="flex:1">Cari komponen</div><span class="pill">Semua</span><span class="pill">Stok rendah</span><span class="btn ghost sm">Ekspor</span></div></div>
+      <table class="table" style="margin-top:8px">
+        <tr><th>Produk</th><th>Kategori</th><th>Harga</th><th>Stok gudang</th><th>Total</th><th>Foto</th><th>Aksi</th></tr>
+        <tr><td>AMD Ryzen 5 5500</td><td>CPU</td><td>[Rp 1.250.000]</td><td>[11]</td><td>11</td><td>Unggah</td><td>Simpan</td></tr>
+        <tr><td>ASUS RX 7600</td><td>GPU</td><td>[Rp 4.500.000]</td><td>[6]</td><td>6</td><td>Unggah</td><td>Simpan</td></tr>
+      </table>
+      <div class="card" style="margin-top:10px"><b class="tiny">Transfer stok</b><div class="row" style="margin-top:6px"><span class="field" style="flex:1">Dari gudang ▾</span><span class="field" style="flex:1">Ke gudang ▾</span><span class="field" style="flex:1">Komponen ▾</span><div class="field" style="width:70px">Qty</div><span class="btn sm">Transfer</span></div></div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Opname stok</b><div class="row" style="margin-top:6px"><span class="field" style="flex:1">Komponen ▾</span><div class="field" style="width:100px">Jumlah fisik</div><span class="btn sm">Simpan opname</span></div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="preset">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/preset</span><h3>Preset</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span>Pesanan</span><span>Inventaris</span><span class="on">Preset</span><span>Pembelian</span><span>Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="line dark w30" style="height:16px"></div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Editor preset</b><div class="grid g2" style="margin-top:6px"><div><div class="label">Nama preset</div><div class="field">Office 2026</div></div><div><div class="label">Tagline</div><div class="field">Hemat untuk kerja</div></div><div><div class="label">Tier</div><div class="field">mid ▾</div></div><div><div class="label">Publikasi</div><div class="tiny">[✓] Publikasikan ke toko</div></div></div>
+        <div class="grid g4" style="margin-top:6px"><div><div class="label">CPU</div><div class="field">Pilih ▾</div></div><div><div class="label">GPU</div><div class="field">Pilih ▾</div></div><div><div class="label">Motherboard</div><div class="field">Pilih ▾</div></div><div><div class="label">RAM</div><div class="field">Pilih ▾</div></div><div><div class="label">SSD</div><div class="field">Pilih ▾</div></div><div><div class="label">PSU</div><div class="field">Pilih ▾</div></div><div><div class="label">Casing</div><div class="field">Pilih ▾</div></div><div><div class="label">Pendingin</div><div class="field">Pilih ▾</div></div></div>
+        <div class="row" style="margin-top:8px"><span class="btn sm">Simpan preset baru</span><span class="tiny">0 komponen · harga otomatis</span></div>
+      </div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Preset tersimpan</b><div class="between" style="margin-top:6px"><span class="tiny">Office 2026 · mid · 7 komponen · 2 versi</span><span class="tiny">Rp 8,2 jt · [Draf] · Hapus</span></div><div class="sep"></div><div class="between"><span class="tiny">Streaming 2026 · low · 8 komponen · 1 versi</span><span class="tiny">Rp 9,1 jt · [Publik] · Hapus</span></div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="pembelian">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/pembelian</span><h3>Pembelian &amp; supplier</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span>Pesanan</span><span>Inventaris</span><span>Preset</span><span class="on">Pembelian</span><span>Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="line dark w40" style="height:16px"></div>
+      <div class="tiny">Buat purchase order, terima barang untuk menambah stok, dan sesuaikan stok lewat opname.</div>
+      <div class="grid g2" style="margin-top:10px">
+        <div class="card"><b class="tiny">Supplier</b><table class="table"><tr><th>Nama</th><th>Kontak</th><th>PO</th></tr><tr><td>PT Digital Nusantara</td><td>Andi · 021...</td><td>3</td></tr><tr><td>CV Komputer Jaya</td><td>Rina · 031...</td><td>1</td></tr></table><div class="sep"></div><b class="tiny">Tambah supplier</b><div class="row" style="margin-top:4px"><div class="field" style="flex:1">Nama</div><div class="field" style="flex:1">Kontak</div><div class="field" style="flex:1">Telepon</div><span class="btn sm">Tambah</span></div></div>
+        <div class="card"><b class="tiny">Buat purchase order</b><div class="label">Supplier</div><div class="field">Pilih supplier ▾</div><div class="label">Komponen</div><div class="field">Pilih komponen ▾</div><div class="row"><div class="field" style="width:70px">Qty</div><div class="field" style="flex:1">Harga beli</div><span class="btn sm">Tambah item</span></div><div class="btn" style="width:100%;margin-top:8px">Buat PO</div></div>
+      </div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Daftar purchase order</b><table class="table"><tr><th>Kode</th><th>Supplier</th><th>Status</th><th>Total</th><th>Tanggal</th><th>Aksi</th></tr><tr><td>PO-2026-003</td><td>PT Digital Nusantara</td><td>Draft</td><td>Rp 12 jt</td><td>12/12</td><td>Terima · Batal</td></tr><tr><td>PO-2026-002</td><td>CV Komputer Jaya</td><td>Diterima</td><td>Rp 8 jt</td><td>10/12</td><td>Detail</td></tr></table></div>
+    </div>
+  </section>
+
+  <section class="frame" id="pelanggan">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/pelanggan</span><h3>Pelanggan</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span>Pesanan</span><span>Inventaris</span><span>Preset</span><span>Pembelian</span><span class="on">Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="between"><div><div class="line dark w30" style="height:16px"></div><div class="tiny">24 pelanggan dari riwayat pesanan. Poin 1 per Rp 10.000.</div></div><span class="btn ghost sm">Ekspor</span></div>
+      <div class="row" style="margin-top:8px"><div class="field" style="width:240px">Cari nama, telepon, email</div><span class="btn ghost sm">Cari</span></div>
+      <div class="grid g3" style="margin-top:8px"><div class="kpi"><span class="tiny">Total pelanggan</span><b>24</b></div><div class="kpi"><span class="tiny">Total belanja</span><b>Rp 182 jt</b></div><div class="kpi"><span class="tiny">Pelanggan setia</span><b>8</b></div></div>
+      <table class="table" style="margin-top:8px"><tr><th>Pelanggan</th><th>Kontak</th><th>Segmen</th><th>Pesanan</th><th>Poin</th><th>Total belanja</th><th>Terakhir</th></tr><tr><td>Budi Santoso</td><td>0812 · budi@demo</td><td>Loyal</td><td>4</td><td>1.820</td><td>Rp 18,2 jt</td><td>12/12</td></tr><tr><td>Rina Kartika</td><td>0813</td><td>VIP</td><td>6</td><td>4.100</td><td>Rp 41 jt</td><td>11/12</td></tr></table>
+    </div>
+  </section>
+
+  <section class="frame" id="detail-pelanggan">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/pelanggan/[key]</span><h3>Detail pelanggan</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span>Pesanan</span><span>Inventaris</span><span>Preset</span><span>Pembelian</span><span class="on">Pelanggan</span><span>Laporan</span><span>Keamanan</span></div>
+      <div class="tiny">← Semua pelanggan</div>
+      <div class="card" style="margin-top:6px"><div class="between"><div class="row"><div class="box" style="width:42px;height:42px;border-radius:10px">B</div><div><b class="tiny">Budi Santoso</b> <span class="pill">Loyal</span><div class="tiny">081234567890 · budi@demo.juraganpc.id</div></div></div><div class="row"><span class="btn ghost sm">Hapus pelanggan</span><div class="tiny">Belanja Rp 18,2 jt<br>Poin 1.820<br>Pesanan 4</div></div></div></div>
+      <div class="grid g2-1" style="margin-top:10px">
+        <div>
+          <div class="card"><div class="between"><b class="tiny">Riwayat pesanan</b><span class="tiny">4 pesanan</span></div><table class="table"><tr><td>JP-0010</td><td>Dikirim</td><td>Rp 4,2 jt</td><td>12/12</td></tr><tr><td>JP-0008</td><td>Selesai</td><td>Rp 7,9 jt</td><td>10/12</td></tr></table></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Catatan &amp; tag</b><div class="row"><div class="field" style="flex:1">Catatan pelanggan</div><div class="field" style="flex:1">VIP, langganan</div><span class="btn sm">Simpan catatan</span></div></div>
+          <div class="card" style="margin-top:8px"><b class="tiny">Alamat tersimpan</b><div class="row"><div class="field" style="flex:1">Rumah · Jl. Melati 12</div><span class="btn ghost sm">Hapus</span></div><div class="row" style="margin-top:4px"><div class="field" style="flex:1">Nama label</div><div class="field" style="flex:1">Alamat</div><span class="btn sm">Tambah</span></div></div>
+        </div>
+        <div><div class="card"><b class="tiny">Produk favorit</b><div class="tiny">Ryzen 5 5500 · 2×</div><div class="tiny">RX 7600 · 1×</div></div><div class="card" style="margin-top:8px"><b class="tiny">Rakitan tersimpan</b><div class="tiny">Rencana Sultan · Rp 84,7 jt</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="laporan-panel">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/laporan</span><h3>Laporan panel</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span>Pesanan</span><span>Inventaris</span><span>Preset</span><span>Pembelian</span><span>Pelanggan</span><span class="on">Laporan</span><span>Keamanan</span></div>
+      <div class="between"><div><div class="line dark w30" style="height:16px"></div><div class="tiny">Penjualan per periode, produk, kategori, dan staff.</div></div><span class="btn ghost sm">Halaman publik ↗</span></div>
+      <div class="bar" style="height:auto;padding:8px;margin-top:8px"><span class="tiny">Dari</span><span class="field" style="width:110px">2026-12-01</span><span class="tiny">Sampai</span><span class="field" style="width:110px">2026-12-12</span><span class="btn sm">Terapkan</span><span class="btn ghost sm" style="margin-left:auto">PDF</span><span class="btn ghost sm">Excel</span></div>
+      <div class="grid g4" style="margin-top:8px"><div class="kpi"><span class="tiny">Omzet lunas</span><b>Rp 182 jt</b></div><div class="kpi"><span class="tiny">Pesanan</span><b>32</b></div><div class="kpi"><span class="tiny">Rata-rata</span><b>Rp 5,7 jt</b></div><div class="kpi"><span class="tiny">Laba kotor</span><b>Rp 32,8 jt</b></div></div>
+      <div class="grid g2" style="margin-top:10px">
+        <div class="card"><b class="tiny">Omzet harian</b><div class="row" style="align-items:flex-end;height:90px;gap:5px;margin-top:6px"><div class="area" style="width:100%;height:40%"></div><div class="area" style="width:100%;height:60%"></div><div class="area" style="width:100%;height:50%"></div><div class="area" style="width:100%;height:80%"></div><div class="area" style="width:100%;height:65%"></div><div class="area" style="width:100%;height:90%"></div></div></div>
+        <div class="card"><b class="tiny">Produk terlaris</b><table class="table"><tr><td>Ryzen 5 5500</td><td>8×</td><td>Rp 10 jt</td></tr><tr><td>RX 7600</td><td>5×</td><td>Rp 22,5 jt</td></tr><tr><td>NV3 1TB</td><td>12×</td><td>Rp 10,2 jt</td></tr></table></div>
+      </div>
+      <div class="grid g3" style="margin-top:10px">
+        <div class="card"><b class="tiny">Per kategori</b><div class="tiny">CPU · Rp 42 jt</div><div class="tiny">GPU · Rp 68 jt</div><div class="tiny">Storage · Rp 20 jt</div></div>
+        <div class="card"><b class="tiny">Per staff</b><div class="tiny">Sari · Rp 42 jt · 8</div><div class="tiny">Dewi · Rp 28 jt · 5</div></div>
+        <div class="card"><b class="tiny">Metode bayar</b><div class="tiny">Tunai · Rp 60 jt</div><div class="tiny">Midtrans · Rp 122 jt</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame" id="keamanan">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/admin/keamanan</span><h3>Pengaturan &amp; keamanan</h3></div>
+    <div class="screen">
+      <div class="bar" style="background:#071426;border-color:#1f3b57"><span class="logo" style="background:#38bdf8"></span><span class="tiny" style="color:#e5e7eb"><b>JuraganPC Panel</b></span><span class="tiny" style="margin-left:auto;color:#94a3b8">Owner · Keluar</span></div>
+      <div class="navh" style="margin-top:8px"><span>Dashboard</span><span>POS Kasir</span><span>Pesanan</span><span>Inventaris</span><span>Preset</span><span>Pembelian</span><span>Pelanggan</span><span>Laporan</span><span class="on">Keamanan</span></div>
+      <div class="line dark w40" style="height:16px"></div>
+      <div class="tiny">Profil toko, akun staff, 2FA, dan audit log. Hanya owner yang bisa mengubah.</div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Profil toko</b><div class="grid g2" style="margin-top:6px"><div><div class="label">URL logo</div><div class="field">/img/logo.png</div></div><div><div class="label">Lokasi toko</div><div class="field">Jl. Mangga Dua Raya 18</div></div><div><div class="label">Nama toko</div><div class="field">JuraganPC</div></div><div><div class="label">Tagline</div><div class="field">Rakit PC impian...</div></div><div><div class="label">WhatsApp</div><div class="field">6281234567890</div></div><div><div class="label">Rekening</div><div class="field">BCA 1234567890</div></div><div><div class="label">Jam operasional</div><div class="field">Senin-Sabtu 09.00-20.00</div></div><div><div class="label">Mata uang</div><div class="field">IDR</div></div><div><div class="label">Pajak (%)</div><div class="field">11</div></div><div><div class="label">Ongkir tetap</div><div class="field">25000</div></div><div><div class="label">Target omzet</div><div class="field">50000000</div></div><div><div class="label">Jadwal email laporan</div><div class="field">Harian ▾</div></div><div><div class="label">Email laporan</div><div class="field">owner@demo</div></div><div><div class="label">Retensi data</div><div class="field">365 hari</div></div><div style="grid-column:span 2"><span class="btn sm">Simpan pengaturan</span></div></div>
+        <div class="row" style="margin-top:8px"><span class="btn ghost sm">Unduh cadangan (JSON)</span><span class="btn ghost sm">Bersihkan data lama</span></div></div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Autentikasi dua faktor (2FA)</b><div class="tiny">Kode 6 digit dari Google Authenticator.</div><div class="row" style="margin-top:5px"><span class="btn ghost sm">Siapkan 2FA</span><span class="tiny">Kode cadangan: ····· ·····</span></div></div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Status integrasi</b><div class="grid g2" style="margin-top:4px"><div class="tiny">Midtrans · Siap</div><div class="tiny">Resend · Siap</div><div class="tiny">Supabase · Siap</div><div class="tiny">Google OAuth · Siap</div></div></div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Staff &amp; akses</b><table class="table"><tr><th>Nama</th><th>Email</th><th>Peran</th><th>2FA</th><th>Aktif</th><th>Aksi</th></tr><tr><td>Sari</td><td>sari@demo</td><td>[Staff ▾]</td><td>—</td><td>Aktif</td><td>Reset sandi · Nonaktifkan</td></tr><tr><td>Juragan</td><td>owner@demo</td><td>[Owner ▾]</td><td>Aktif</td><td>Aktif</td><td>Reset sandi · Nonaktifkan</td></tr></table><div class="row" style="margin-top:6px"><div class="field" style="flex:1">Nama staff</div><div class="field" style="flex:1">email@toko.id</div><div class="field" style="width:90px">Staff ▾</div><span class="btn sm">Tambah</span></div></div>
+      <div class="card" style="margin-top:8px"><b class="tiny">Audit log</b><div class="tiny">Sari · tambah-produk · Uji SSD 1TB (ssd1) · 12/12 08.00</div><div class="tiny">Owner · retensi-data · {"audit":0} · 12/12 08.10</div><div class="tiny">sistem · notifikasi-restock · AMD Ryzen 5 5500 tersisa 4 · 12/12 08.15</div></div>
+    </div>
+  </section>
+
+  <section class="frame" id="label">
+    <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/label/[code]</span><h3>Label pengiriman (cetak)</h3></div>
+    <div class="screen">
+      <div class="between" style="max-width:420px;margin:0 auto"><span class="tiny">(tanpa navigasi panel)</span><span class="btn sm">Cetak label</span></div>
+      <div class="card" style="max-width:420px;margin:8px auto">
+        <div class="between"><div><b>JuraganPC</b><div class="tiny">Label pengiriman</div></div><div class="tiny" style="text-align:right">JP-2026-0010<br>12/12/2026</div></div>
+        <div class="sep"></div>
+        <div class="tiny">PENERIMA</div>
+        <div class="line dark w40"></div>
+        <div class="tiny">081234567890</div>
+        <div class="tiny">Jl. Melati 12, Jakarta Selatan</div>
+        <div class="card" style="margin-top:6px;border-style:dashed"><div class="row"><div style="flex:1"><div class="tiny">Kurir</div><b class="tiny">JNE REG</b></div><div style="flex:1"><div class="tiny">Resi</div><b class="tiny">JNE123456</b></div></div><div class="row" style="margin-top:4px"><div style="flex:1"><div class="tiny">Status</div><div class="tiny">dikirim</div></div><div style="flex:1"><div class="tiny">Total</div><div class="tiny">Rp 4,2 jt</div></div></div></div>
+        <div class="tiny" style="margin-top:6px">Item: Ryzen 5 5500 1× · RX 7600 1×</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

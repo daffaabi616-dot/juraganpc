@@ -1,0 +1,1547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1">
+  <xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+  <uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+    <packagedElement xmi:type="uml:Package" xmi:id="EAPK_Class" name="JuraganPC - Class Diagram" visibility="public">
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_USER" name="User" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000002_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000003_JPC" name="name" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000004_JPC" name="email" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000005_JPC" name="role" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000006_JPC" name="passwordHash" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000007_JPC" name="active" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000008_JPC" name="twoFactorEnabled" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000009_JPC" name="createdAt" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_CUSTOMERMETA" name="CustomerMeta" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000010_JPC" name="key" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000011_JPC" name="notes" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000012_JPC" name="tags" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000013_JPC" name="addresses" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_BUILD" name="Build" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000014_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000015_JPC" name="userId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000016_JPC" name="name" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000017_JPC" name="itemIds" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000018_JPC" name="total" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000019_JPC" name="createdAt" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_COMPONENT" name="Component" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000020_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000021_JPC" name="category" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000022_JPC" name="brand" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000023_JPC" name="model" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000024_JPC" name="price" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000025_JPC" name="tier" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000026_JPC" name="stock" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000027_JPC" name="specs" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_ORDER" name="Order" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000028_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000029_JPC" name="code" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000030_JPC" name="userId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000031_JPC" name="status" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000032_JPC" name="method" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000033_JPC" name="channel" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000034_JPC" name="subtotal" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000035_JPC" name="discount" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000036_JPC" name="shipping" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000037_JPC" name="tax" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000038_JPC" name="total" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000039_JPC" name="courier" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000040_JPC" name="tracking" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000041_JPC" name="createdAt" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000042_JPC" name="paidAt" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_ORDERITEM" name="OrderItem" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000043_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000044_JPC" name="name" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000045_JPC" name="brand" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000046_JPC" name="category" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000047_JPC" name="price" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000048_JPC" name="qty" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_PAYMENT" name="PaymentPart" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000049_JPC" name="method" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000050_JPC" name="amount" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_REFUND" name="Refund" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000051_JPC" name="amount" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000052_JPC" name="reason" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000053_JPC" name="at" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000054_JPC" name="by" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_WAREHOUSE" name="Warehouse" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000055_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000056_JPC" name="name" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000057_JPC" name="address" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_SUPPLIER" name="Supplier" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000058_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000059_JPC" name="name" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000060_JPC" name="contact" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000061_JPC" name="phone" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000062_JPC" name="address" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_PURCHASEORDER" name="PurchaseOrder" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000063_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000064_JPC" name="code" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000065_JPC" name="supplierId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000066_JPC" name="status" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000067_JPC" name="total" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000068_JPC" name="receivedAt" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_PRESET" name="StoredPreset" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000069_JPC" name="slug" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000070_JPC" name="name" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000071_JPC" name="tier" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000072_JPC" name="items" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000073_JPC" name="published" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000074_JPC" name="priceMode" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000075_JPC" name="versions" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_CUSTOMPRODUCT" name="CustomProduct" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000076_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000077_JPC" name="category" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000078_JPC" name="brand" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000079_JPC" name="model" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000080_JPC" name="price" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000081_JPC" name="tier" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_COUPON" name="Coupon" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000082_JPC" name="code" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000083_JPC" name="percent" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000084_JPC" name="active" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_PRICEPOINT" name="PricePoint" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000085_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000086_JPC" name="at" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000087_JPC" name="price" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_AUDIT" name="AuditEntry" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000088_JPC" name="id" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000089_JPC" name="at" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000090_JPC" name="actor" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000091_JPC" name="action" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000092_JPC" name="detail" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_SETTINGS" name="Settings" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000093_JPC" name="storeName" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000094_JPC" name="taxPercent" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000095_JPC" name="shippingFlat" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000096_JPC" name="monthlyTarget" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000097_JPC" name="reportSchedule" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000098_JPC" name="retentionDays" visibility="private"/>
+          </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CLS_NEWSLETTER" name="Newsletter" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000099_JPC" name="email" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ATTR_000100_JPC" name="at" visibility="private"/>
+          </packagedElement>
+    </packagedElement>
+  </uml:Model>
+  <xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+    <elements>
+    <element xmi:idref="EAPK_Class" xmi:type="uml:Package" name="JuraganPC - Class Diagram" scope="public">
+      <model package2="EAPK_Class" package="EAPK_ROOT_JPC" tpos="0" ea_localid="1" ea_eleType="package"/>
+      <properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <packageproperties version="1.0"/>
+    </element>
+    <element xmi:idref="EAID_CLS_USER" xmi:type="uml:Class" name="User" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="10" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000002_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000003_JPC" name="name" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000004_JPC" name="email" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000005_JPC" name="role" scope="Private">
+          <properties type="Role" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000006_JPC" name="passwordHash" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000007_JPC" name="active" scope="Private">
+          <properties type="boolean" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000008_JPC" name="twoFactorEnabled" scope="Private">
+          <properties type="boolean" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000009_JPC" name="createdAt" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_USER_ORDER" start="EAID_CLS_USER" end="EAID_CLS_ORDER"/>
+        <Association xmi:id="EAID_LINK_USER_BUILD" start="EAID_CLS_USER" end="EAID_CLS_BUILD"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_CUSTOMERMETA" xmi:type="uml:Class" name="CustomerMeta" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="11" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000010_JPC" name="key" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000011_JPC" name="notes" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000012_JPC" name="tags" scope="Private">
+          <properties type="string[]" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000013_JPC" name="addresses" scope="Private">
+          <properties type="CustomerAddress[]" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+    </element>
+    <element xmi:idref="EAID_CLS_BUILD" xmi:type="uml:Class" name="Build" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="12" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000014_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000015_JPC" name="userId" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000016_JPC" name="name" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000017_JPC" name="itemIds" scope="Private">
+          <properties type="string[]" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000018_JPC" name="total" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000019_JPC" name="createdAt" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_USER_BUILD" start="EAID_CLS_USER" end="EAID_CLS_BUILD"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_COMPONENT" xmi:type="uml:Class" name="Component" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="13" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000020_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000021_JPC" name="category" scope="Private">
+          <properties type="Category" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000022_JPC" name="brand" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000023_JPC" name="model" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000024_JPC" name="price" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000025_JPC" name="tier" scope="Private">
+          <properties type="Tier" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000026_JPC" name="stock" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000027_JPC" name="specs" scope="Private">
+          <properties type="object" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_COMPONENT_CUSTOM" start="EAID_CLS_COMPONENT" end="EAID_CLS_CUSTOMPRODUCT"/>
+        <Association xmi:id="EAID_LINK_COMPONENT_PRICE" start="EAID_CLS_COMPONENT" end="EAID_CLS_PRICEPOINT"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_ORDER" xmi:type="uml:Class" name="Order" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="14" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000028_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000029_JPC" name="code" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000030_JPC" name="userId" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000031_JPC" name="status" scope="Private">
+          <properties type="OrderStatus" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000032_JPC" name="method" scope="Private">
+          <properties type="PaymentMethod" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000033_JPC" name="channel" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000034_JPC" name="subtotal" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000035_JPC" name="discount" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000036_JPC" name="shipping" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000037_JPC" name="tax" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000038_JPC" name="total" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000039_JPC" name="courier" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000040_JPC" name="tracking" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000041_JPC" name="createdAt" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000042_JPC" name="paidAt" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_USER_ORDER" start="EAID_CLS_USER" end="EAID_CLS_ORDER"/>
+        <Association xmi:id="EAID_LINK_ORDER_ITEM" start="EAID_CLS_ORDER" end="EAID_CLS_ORDERITEM"/>
+        <Association xmi:id="EAID_LINK_ORDER_PAYMENT" start="EAID_CLS_ORDER" end="EAID_CLS_PAYMENT"/>
+        <Association xmi:id="EAID_LINK_ORDER_REFUND" start="EAID_CLS_ORDER" end="EAID_CLS_REFUND"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_ORDERITEM" xmi:type="uml:Class" name="OrderItem" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="15" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000043_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000044_JPC" name="name" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000045_JPC" name="brand" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000046_JPC" name="category" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000047_JPC" name="price" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000048_JPC" name="qty" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_ORDER_ITEM" start="EAID_CLS_ORDER" end="EAID_CLS_ORDERITEM"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_PAYMENT" xmi:type="uml:Class" name="PaymentPart" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="16" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000049_JPC" name="method" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000050_JPC" name="amount" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_ORDER_PAYMENT" start="EAID_CLS_ORDER" end="EAID_CLS_PAYMENT"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_REFUND" xmi:type="uml:Class" name="Refund" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="17" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000051_JPC" name="amount" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000052_JPC" name="reason" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000053_JPC" name="at" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000054_JPC" name="by" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_ORDER_REFUND" start="EAID_CLS_ORDER" end="EAID_CLS_REFUND"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_WAREHOUSE" xmi:type="uml:Class" name="Warehouse" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="18" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000055_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000056_JPC" name="name" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000057_JPC" name="address" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_WAREHOUSE_SUPPLIER" start="EAID_CLS_WAREHOUSE" end="EAID_CLS_SUPPLIER"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_SUPPLIER" xmi:type="uml:Class" name="Supplier" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="19" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000058_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000059_JPC" name="name" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000060_JPC" name="contact" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000061_JPC" name="phone" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000062_JPC" name="address" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_WAREHOUSE_SUPPLIER" start="EAID_CLS_WAREHOUSE" end="EAID_CLS_SUPPLIER"/>
+        <Association xmi:id="EAID_LINK_SUPPLIER_PO" start="EAID_CLS_SUPPLIER" end="EAID_CLS_PURCHASEORDER"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_PURCHASEORDER" xmi:type="uml:Class" name="PurchaseOrder" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="20" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000063_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000064_JPC" name="code" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000065_JPC" name="supplierId" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000066_JPC" name="status" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000067_JPC" name="total" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000068_JPC" name="receivedAt" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_SUPPLIER_PO" start="EAID_CLS_SUPPLIER" end="EAID_CLS_PURCHASEORDER"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_PRESET" xmi:type="uml:Class" name="StoredPreset" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="21" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000069_JPC" name="slug" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000070_JPC" name="name" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000071_JPC" name="tier" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000072_JPC" name="items" scope="Private">
+          <properties type="PresetItem[]" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000073_JPC" name="published" scope="Private">
+          <properties type="boolean" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000074_JPC" name="priceMode" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000075_JPC" name="versions" scope="Private">
+          <properties type="Version[]" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+    </element>
+    <element xmi:idref="EAID_CLS_CUSTOMPRODUCT" xmi:type="uml:Class" name="CustomProduct" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="22" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000076_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000077_JPC" name="category" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000078_JPC" name="brand" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000079_JPC" name="model" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000080_JPC" name="price" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000081_JPC" name="tier" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_COMPONENT_CUSTOM" start="EAID_CLS_COMPONENT" end="EAID_CLS_CUSTOMPRODUCT"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_COUPON" xmi:type="uml:Class" name="Coupon" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="23" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000082_JPC" name="code" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000083_JPC" name="percent" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000084_JPC" name="active" scope="Private">
+          <properties type="boolean" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+    </element>
+    <element xmi:idref="EAID_CLS_PRICEPOINT" xmi:type="uml:Class" name="PricePoint" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="24" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000085_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000086_JPC" name="at" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000087_JPC" name="price" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+      <links>
+        <Association xmi:id="EAID_LINK_COMPONENT_PRICE" start="EAID_CLS_COMPONENT" end="EAID_CLS_PRICEPOINT"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_CLS_AUDIT" xmi:type="uml:Class" name="AuditEntry" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="25" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000088_JPC" name="id" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000089_JPC" name="at" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000090_JPC" name="actor" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000091_JPC" name="action" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000092_JPC" name="detail" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+    </element>
+    <element xmi:idref="EAID_CLS_SETTINGS" xmi:type="uml:Class" name="Settings" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="26" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000093_JPC" name="storeName" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000094_JPC" name="taxPercent" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000095_JPC" name="shippingFlat" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000096_JPC" name="monthlyTarget" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000097_JPC" name="reportSchedule" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000098_JPC" name="retentionDays" scope="Private">
+          <properties type="number" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+    </element>
+    <element xmi:idref="EAID_CLS_NEWSLETTER" xmi:type="uml:Class" name="Newsletter" scope="public">
+      <model package="EAPK_Class" tpos="0" ea_localid="27" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Class" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Class"/>
+      <attributes>
+        <attribute xmi:idref="EAID_ATTR_000099_JPC" name="email" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+        <attribute xmi:idref="EAID_ATTR_000100_JPC" name="at" scope="Private">
+          <properties type="string" collection="false" static="0" duplicates="0" changeability="changeable"/>
+          <bounds lower="1" upper="1"/>
+          <stereotype/>
+          <styleex value="volatile=0;"/>
+          <tags/>
+          <xrefs/>
+        </attribute>
+      </attributes>
+    </element>
+    </elements>
+    <connectors>
+    <connector xmi:idref="EAID_LINK_USER_ORDER">
+      <source xmi:idref="EAID_CLS_USER">
+        <model ea_localid="10" type="Class" name="User"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_ORDER">
+        <model ea_localid="14" type="Class" name="Order"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="user" rb="orders 0..*"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_USER_BUILD">
+      <source xmi:idref="EAID_CLS_USER">
+        <model ea_localid="10" type="Class" name="User"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_BUILD">
+        <model ea_localid="12" type="Class" name="Build"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="user" rb="builds 0..*"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_ORDER_ITEM">
+      <source xmi:idref="EAID_CLS_ORDER">
+        <model ea_localid="14" type="Class" name="Order"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_ORDERITEM">
+        <model ea_localid="15" type="Class" name="OrderItem"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="order" rb="items 1..*"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_ORDER_PAYMENT">
+      <source xmi:idref="EAID_CLS_ORDER">
+        <model ea_localid="14" type="Class" name="Order"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_PAYMENT">
+        <model ea_localid="16" type="Class" name="PaymentPart"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="order" rb="payments 0..*"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_ORDER_REFUND">
+      <source xmi:idref="EAID_CLS_ORDER">
+        <model ea_localid="14" type="Class" name="Order"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_REFUND">
+        <model ea_localid="17" type="Class" name="Refund"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="order" rb="refund 0..1"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_WAREHOUSE_SUPPLIER">
+      <source xmi:idref="EAID_CLS_WAREHOUSE">
+        <model ea_localid="18" type="Class" name="Warehouse"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_SUPPLIER">
+        <model ea_localid="19" type="Class" name="Supplier"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="warehouse" rb="suppliers 0..*"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_SUPPLIER_PO">
+      <source xmi:idref="EAID_CLS_SUPPLIER">
+        <model ea_localid="19" type="Class" name="Supplier"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_PURCHASEORDER">
+        <model ea_localid="20" type="Class" name="PurchaseOrder"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="supplier" rb="orders 0..*"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_COMPONENT_CUSTOM">
+      <source xmi:idref="EAID_CLS_COMPONENT">
+        <model ea_localid="13" type="Class" name="Component"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_CUSTOMPRODUCT">
+        <model ea_localid="22" type="Class" name="CustomProduct"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="component" rb="custom 0..1"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_COMPONENT_PRICE">
+      <source xmi:idref="EAID_CLS_COMPONENT">
+        <model ea_localid="13" type="Class" name="Component"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_CLS_PRICEPOINT">
+        <model ea_localid="24" type="Class" name="PricePoint"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="101"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels lb="component" rb="prices 0..*"/>
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    </connectors>
+    <primitivetypes>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPrimitiveTypesPackage" name="EA_PrimitiveTypes_Package" visibility="public"/>
+    </primitivetypes>
+    <profiles/>
+    <diagrams>
+      <diagram xmi:id="EAID_DG_000101_JPC">
+        <model package="EAPK_Class" localID="1" owner="EAPK_Class"/>
+        <properties name="Class Diagram Domain JuraganPC" type="Logical"/>
+        <project author="JuraganPC" version="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00"/>
+        <style1 value="ShowPrivate=1;ShowProtected=1;ShowPublic=1;HideRelationships=0;Locked=0;Border=1;HighlightForeign=1;PackageContents=1;ShowDetails=0;Orientation=P;Zoom=100;ShowTags=0;ShowShape=1;ConnectorNotation=UML 2.1;"/>
+        <style2 value="ExcludeRTF=0;DocAll=0;HideQuals=0;SeqTopMargin=50;SwimlanesActive=1;MatrixActive=0;Theme=:119;SuppressedCompartments=;"/>
+        <swimlanes value="locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;"/>
+        <matrixitems value="locked=false;matrixactive=false;swimlanesactive=true;kanbanactive=false;width=1;clrLine=0;"/>
+        <extendedProperties/>
+        <elements>
+          <element geometry="Left=40;Top=40;Right=290;Bottom=202;" subject="EAID_CLS_USER" seqno="0" style=""/>
+          <element geometry="Left=40;Top=290;Right=290;Bottom=388;" subject="EAID_CLS_CUSTOMERMETA" seqno="0" style=""/>
+          <element geometry="Left=40;Top=440;Right=290;Bottom=570;" subject="EAID_CLS_BUILD" seqno="0" style=""/>
+          <element geometry="Left=40;Top=610;Right=290;Bottom=772;" subject="EAID_CLS_COMPONENT" seqno="0" style=""/>
+          <element geometry="Left=360;Top=40;Right=610;Bottom=314;" subject="EAID_CLS_ORDER" seqno="0" style=""/>
+          <element geometry="Left=360;Top=430;Right=610;Bottom=560;" subject="EAID_CLS_ORDERITEM" seqno="0" style=""/>
+          <element geometry="Left=360;Top=580;Right=610;Bottom=646;" subject="EAID_CLS_PAYMENT" seqno="0" style=""/>
+          <element geometry="Left=360;Top=680;Right=610;Bottom=778;" subject="EAID_CLS_REFUND" seqno="0" style=""/>
+          <element geometry="Left=700;Top=40;Right=950;Bottom=122;" subject="EAID_CLS_WAREHOUSE" seqno="0" style=""/>
+          <element geometry="Left=700;Top=180;Right=950;Bottom=294;" subject="EAID_CLS_SUPPLIER" seqno="0" style=""/>
+          <element geometry="Left=700;Top=330;Right=950;Bottom=460;" subject="EAID_CLS_PURCHASEORDER" seqno="0" style=""/>
+          <element geometry="Left=700;Top=500;Right=950;Bottom=646;" subject="EAID_CLS_PRESET" seqno="0" style=""/>
+          <element geometry="Left=700;Top=700;Right=950;Bottom=830;" subject="EAID_CLS_CUSTOMPRODUCT" seqno="0" style=""/>
+          <element geometry="Left=1020;Top=40;Right=1270;Bottom=122;" subject="EAID_CLS_COUPON" seqno="0" style=""/>
+          <element geometry="Left=1020;Top=170;Right=1270;Bottom=252;" subject="EAID_CLS_PRICEPOINT" seqno="0" style=""/>
+          <element geometry="Left=1020;Top=290;Right=1270;Bottom=404;" subject="EAID_CLS_AUDIT" seqno="0" style=""/>
+          <element geometry="Left=1020;Top=430;Right=1270;Bottom=560;" subject="EAID_CLS_SETTINGS" seqno="0" style=""/>
+          <element geometry="Left=1020;Top=620;Right=1270;Bottom=686;" subject="EAID_CLS_NEWSLETTER" seqno="0" style=""/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_USER_ORDER" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_USER_BUILD" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_ORDER_ITEM" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_ORDER_PAYMENT" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_ORDER_REFUND" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_WAREHOUSE_SUPPLIER" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_SUPPLIER_PO" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_COMPONENT_CUSTOM" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_COMPONENT_PRICE" style=";Hidden=0;"/>
+        </elements>
+      </diagram>
+    </diagrams>
+  </xmi:Extension>
+</xmi:XMI>

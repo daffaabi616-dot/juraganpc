@@ -1,0 +1,1942 @@
+{
+  "generatedAt": "2026-12-12T13:35:59.833Z",
+  "generatedAtLabel": "12 Desember 2026 pukul 20.35 WIB",
+  "summary": {
+    "total": 249,
+    "customer": 100,
+    "staff": 149,
+    "implemented": 249,
+    "partial": 0,
+    "planned": 0
+  },
+  "customerModules": [
+    {
+      "module": "Beranda",
+      "total": 10,
+      "implemented": 10,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Katalog",
+      "total": 12,
+      "implemented": 12,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Simulasi Rakit",
+      "total": 28,
+      "implemented": 28,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Akun",
+      "total": 12,
+      "implemented": 12,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Checkout",
+      "total": 12,
+      "implemented": 12,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Konten",
+      "total": 10,
+      "implemented": 10,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Layanan",
+      "total": 8,
+      "implemented": 8,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Aksesibilitas",
+      "total": 8,
+      "implemented": 8,
+      "partial": 0,
+      "planned": 0
+    }
+  ],
+  "staffModules": [
+    {
+      "module": "Dashboard",
+      "total": 14,
+      "implemented": 14,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "POS",
+      "total": 24,
+      "implemented": 24,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Pesanan",
+      "total": 20,
+      "implemented": 20,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Inventaris",
+      "total": 20,
+      "implemented": 20,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Pelanggan",
+      "total": 12,
+      "implemented": 12,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Preset",
+      "total": 9,
+      "implemented": 9,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Laporan",
+      "total": 16,
+      "implemented": 16,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Pengguna",
+      "total": 10,
+      "implemented": 10,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Pengaturan",
+      "total": 12,
+      "implemented": 12,
+      "partial": 0,
+      "planned": 0
+    },
+    {
+      "module": "Keamanan",
+      "total": 12,
+      "implemented": 12,
+      "partial": 0,
+      "planned": 0
+    }
+  ],
+  "features": [
+    {
+      "id": "C-001",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Hero dengan animasi masuk",
+      "status": "implemented"
+    },
+    {
+      "id": "C-002",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Kartu tier low, mid, high, sultan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-003",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Grid kategori komponen",
+      "status": "implemented"
+    },
+    {
+      "id": "C-004",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Marquee 20+ merek",
+      "status": "implemented"
+    },
+    {
+      "id": "C-005",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Preset rekomendasi",
+      "status": "implemented"
+    },
+    {
+      "id": "C-006",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Testimoni pelanggan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-007",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "CTA konsultasi WhatsApp",
+      "status": "implemented"
+    },
+    {
+      "id": "C-008",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Pencarian global di header",
+      "status": "implemented"
+    },
+    {
+      "id": "C-009",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Tema gelap konsisten",
+      "status": "implemented"
+    },
+    {
+      "id": "C-010",
+      "role": "customer",
+      "module": "Beranda",
+      "name": "Layout responsif",
+      "status": "implemented"
+    },
+    {
+      "id": "C-011",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Grid produk",
+      "status": "implemented"
+    },
+    {
+      "id": "C-012",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Filter kategori",
+      "status": "implemented"
+    },
+    {
+      "id": "C-013",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Filter merek",
+      "status": "implemented"
+    },
+    {
+      "id": "C-014",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Filter rentang harga",
+      "status": "implemented"
+    },
+    {
+      "id": "C-015",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Urutkan harga dan nama",
+      "status": "implemented"
+    },
+    {
+      "id": "C-016",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Pencarian produk",
+      "status": "implemented"
+    },
+    {
+      "id": "C-017",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Detail produk dengan foto dan spesifikasi",
+      "status": "implemented"
+    },
+    {
+      "id": "C-018",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Stok tampil",
+      "status": "implemented"
+    },
+    {
+      "id": "C-019",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Badge tier",
+      "status": "implemented"
+    },
+    {
+      "id": "C-020",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Perbandingan produk",
+      "status": "implemented"
+    },
+    {
+      "id": "C-021",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Wishlist di browser",
+      "status": "implemented"
+    },
+    {
+      "id": "C-022",
+      "role": "customer",
+      "module": "Katalog",
+      "name": "Pagination",
+      "status": "implemented"
+    },
+    {
+      "id": "C-023",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Pilih CPU AMD atau Intel",
+      "status": "implemented"
+    },
+    {
+      "id": "C-024",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Pilih VGA NVIDIA atau AMD",
+      "status": "implemented"
+    },
+    {
+      "id": "C-025",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Filter motherboard per socket",
+      "status": "implemented"
+    },
+    {
+      "id": "C-026",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Filter RAM per tipe DDR",
+      "status": "implemented"
+    },
+    {
+      "id": "C-027",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Cek kebutuhan watt PSU",
+      "status": "implemented"
+    },
+    {
+      "id": "C-028",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Cek form factor casing",
+      "status": "implemented"
+    },
+    {
+      "id": "C-029",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Cek socket cooler",
+      "status": "implemented"
+    },
+    {
+      "id": "C-030",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Total harga live",
+      "status": "implemented"
+    },
+    {
+      "id": "C-031",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Simpan build untuk pelanggan login",
+      "status": "implemented"
+    },
+    {
+      "id": "C-032",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Muat preset ke builder",
+      "status": "implemented"
+    },
+    {
+      "id": "C-033",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Bagikan tautan build",
+      "status": "implemented"
+    },
+    {
+      "id": "C-034",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Ekspor PDF",
+      "status": "implemented"
+    },
+    {
+      "id": "C-035",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Peringatan kompatibilitas",
+      "status": "implemented"
+    },
+    {
+      "id": "C-036",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Rekomendasi upgrade otomatis",
+      "status": "implemented"
+    },
+    {
+      "id": "C-037",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Atur jumlah item",
+      "status": "implemented"
+    },
+    {
+      "id": "C-038",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Reset rakitan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-039",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Estimasi watt",
+      "status": "implemented"
+    },
+    {
+      "id": "C-040",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Harga komponen 2026",
+      "status": "implemented"
+    },
+    {
+      "id": "C-041",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Stok per komponen",
+      "status": "implemented"
+    },
+    {
+      "id": "C-042",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Subtotal per baris",
+      "status": "implemented"
+    },
+    {
+      "id": "C-043",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Diskon otomatis (kupon checkout)",
+      "status": "implemented"
+    },
+    {
+      "id": "C-044",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Ongkir otomatis",
+      "status": "implemented"
+    },
+    {
+      "id": "C-045",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Cicilan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-046",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Bandingkan dua build",
+      "status": "implemented"
+    },
+    {
+      "id": "C-047",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Duplikat build",
+      "status": "implemented"
+    },
+    {
+      "id": "C-048",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Ubah nama build",
+      "status": "implemented"
+    },
+    {
+      "id": "C-049",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Checkout dari builder",
+      "status": "implemented"
+    },
+    {
+      "id": "C-050",
+      "role": "customer",
+      "module": "Simulasi Rakit",
+      "name": "Peringatan stok menipis",
+      "status": "implemented"
+    },
+    {
+      "id": "C-051",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Login Google",
+      "status": "implemented"
+    },
+    {
+      "id": "C-052",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Verifikasi OTP email (daftar & lupa sandi)",
+      "status": "implemented"
+    },
+    {
+      "id": "C-053",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Login demo tiga peran",
+      "status": "implemented"
+    },
+    {
+      "id": "C-054",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Profil pelanggan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-055",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Kelola alamat",
+      "status": "implemented"
+    },
+    {
+      "id": "C-056",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Build tersimpan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-057",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Riwayat pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-058",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Status pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-059",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Invoice PDF",
+      "status": "implemented"
+    },
+    {
+      "id": "C-060",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Tracking kurir",
+      "status": "implemented"
+    },
+    {
+      "id": "C-061",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Ubah kata sandi",
+      "status": "implemented"
+    },
+    {
+      "id": "C-062",
+      "role": "customer",
+      "module": "Akun",
+      "name": "Notifikasi akun",
+      "status": "implemented"
+    },
+    {
+      "id": "C-063",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Keranjang dari builder",
+      "status": "implemented"
+    },
+    {
+      "id": "C-064",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Pembayaran tunai",
+      "status": "implemented"
+    },
+    {
+      "id": "C-065",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Midtrans Snap (sandbox)",
+      "status": "implemented"
+    },
+    {
+      "id": "C-066",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "QRIS langsung",
+      "status": "implemented"
+    },
+    {
+      "id": "C-067",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Virtual account langsung",
+      "status": "implemented"
+    },
+    {
+      "id": "C-068",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Instruksi pembayaran",
+      "status": "implemented"
+    },
+    {
+      "id": "C-069",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Ringkasan pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-070",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Ongkir otomatis",
+      "status": "implemented"
+    },
+    {
+      "id": "C-071",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Kupon diskon",
+      "status": "implemented"
+    },
+    {
+      "id": "C-072",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Konfirmasi pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-073",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Email struk via Resend",
+      "status": "implemented"
+    },
+    {
+      "id": "C-074",
+      "role": "customer",
+      "module": "Checkout",
+      "name": "Status pembayaran",
+      "status": "implemented"
+    },
+    {
+      "id": "C-075",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Blog",
+      "status": "implemented"
+    },
+    {
+      "id": "C-076",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Panduan rakit",
+      "status": "implemented"
+    },
+    {
+      "id": "C-077",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Glosarium",
+      "status": "implemented"
+    },
+    {
+      "id": "C-078",
+      "role": "customer",
+      "module": "Konten",
+      "name": "FAQ",
+      "status": "implemented"
+    },
+    {
+      "id": "C-079",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Panduan tier di halaman preset",
+      "status": "implemented"
+    },
+    {
+      "id": "C-080",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Benchmark estimasi",
+      "status": "implemented"
+    },
+    {
+      "id": "C-081",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Komparasi komponen",
+      "status": "implemented"
+    },
+    {
+      "id": "C-082",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Video (tautan YouTube)",
+      "status": "implemented"
+    },
+    {
+      "id": "C-083",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Berita harga dan riwayat harga",
+      "status": "implemented"
+    },
+    {
+      "id": "C-084",
+      "role": "customer",
+      "module": "Konten",
+      "name": "Newsletter",
+      "status": "implemented"
+    },
+    {
+      "id": "C-085",
+      "role": "customer",
+      "module": "Layanan",
+      "name": "Garansi",
+      "status": "implemented"
+    },
+    {
+      "id": "C-086",
+      "role": "customer",
+      "module": "Layanan",
+      "name": "RMA",
+      "status": "implemented"
+    },
+    {
+      "id": "C-087",
+      "role": "customer",
+      "module": "Layanan",
+      "name": "Konsultasi WhatsApp",
+      "status": "implemented"
+    },
+    {
+      "id": "C-088",
+      "role": "customer",
+      "module": "Layanan",
+      "name": "Service center",
+      "status": "implemented"
+    },
+    {
+      "id": "C-089",
+      "role": "customer",
+      "module": "Layanan",
+      "name": "Trade-in",
+      "status": "implemented"
+    },
+    {
+      "id": "C-090",
+      "role": "customer",
+      "module": "Layanan",
+      "name": "Cicilan",
+      "status": "implemented"
+    },
+    {
+      "id": "C-091",
+      "role": "customer",
+      "module": "Layanan",
+      "name": "Pengiriman",
+      "status": "implemented"
+    },
+    {
+      "id": "C-092",
+      "role": "customer",
+      "module": "Layanan",
+      "name": "Toko offline",
+      "status": "implemented"
+    },
+    {
+      "id": "C-093",
+      "role": "customer",
+      "module": "Aksesibilitas",
+      "name": "Navigasi keyboard dasar",
+      "status": "implemented"
+    },
+    {
+      "id": "C-094",
+      "role": "customer",
+      "module": "Aksesibilitas",
+      "name": "Label ARIA dasar",
+      "status": "implemented"
+    },
+    {
+      "id": "C-095",
+      "role": "customer",
+      "module": "Aksesibilitas",
+      "name": "Kontras teks",
+      "status": "implemented"
+    },
+    {
+      "id": "C-096",
+      "role": "customer",
+      "module": "Aksesibilitas",
+      "name": "Hormati reduced motion",
+      "status": "implemented"
+    },
+    {
+      "id": "C-097",
+      "role": "customer",
+      "module": "Aksesibilitas",
+      "name": "Alt text gambar",
+      "status": "implemented"
+    },
+    {
+      "id": "C-098",
+      "role": "customer",
+      "module": "Aksesibilitas",
+      "name": "Fokus terlihat",
+      "status": "implemented"
+    },
+    {
+      "id": "C-099",
+      "role": "customer",
+      "module": "Aksesibilitas",
+      "name": "Pengatur ukuran font",
+      "status": "implemented"
+    },
+    {
+      "id": "C-100",
+      "role": "customer",
+      "module": "Aksesibilitas",
+      "name": "Pilihan bahasa (menu dan footer)",
+      "status": "implemented"
+    },
+    {
+      "id": "S-001",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Kartu ringkasan omzet",
+      "status": "implemented"
+    },
+    {
+      "id": "S-002",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Jumlah pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-003",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Stok menipis",
+      "status": "implemented"
+    },
+    {
+      "id": "S-004",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Jumlah pelanggan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-005",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Grafik omzet tujuh hari",
+      "status": "implemented"
+    },
+    {
+      "id": "S-006",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Pesanan terbaru",
+      "status": "implemented"
+    },
+    {
+      "id": "S-007",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Ringkasan status pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-008",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Target bulanan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-009",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Perbandingan periode",
+      "status": "implemented"
+    },
+    {
+      "id": "S-010",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Produk terlaris",
+      "status": "implemented"
+    },
+    {
+      "id": "S-011",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Kinerja staff",
+      "status": "implemented"
+    },
+    {
+      "id": "S-012",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Notifikasi pesanan baru langsung (SSE)",
+      "status": "implemented"
+    },
+    {
+      "id": "S-013",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Navigasi cepat ke POS",
+      "status": "implemented"
+    },
+    {
+      "id": "S-014",
+      "role": "owner-staff",
+      "module": "Dashboard",
+      "name": "Widget stok masuk",
+      "status": "implemented"
+    },
+    {
+      "id": "S-015",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Pencarian produk",
+      "status": "implemented"
+    },
+    {
+      "id": "S-016",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Keranjang",
+      "status": "implemented"
+    },
+    {
+      "id": "S-017",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Ubah jumlah",
+      "status": "implemented"
+    },
+    {
+      "id": "S-018",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Hapus item",
+      "status": "implemented"
+    },
+    {
+      "id": "S-019",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Total otomatis",
+      "status": "implemented"
+    },
+    {
+      "id": "S-020",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Pembayaran tunai",
+      "status": "implemented"
+    },
+    {
+      "id": "S-021",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Hitung kembalian",
+      "status": "implemented"
+    },
+    {
+      "id": "S-022",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Struk cetak",
+      "status": "implemented"
+    },
+    {
+      "id": "S-023",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Cek stok",
+      "status": "implemented"
+    },
+    {
+      "id": "S-024",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Pilih pelanggan terdaftar",
+      "status": "implemented"
+    },
+    {
+      "id": "S-025",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Diskon manual",
+      "status": "implemented"
+    },
+    {
+      "id": "S-026",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Pajak",
+      "status": "implemented"
+    },
+    {
+      "id": "S-027",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Metode Midtrans",
+      "status": "implemented"
+    },
+    {
+      "id": "S-028",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Split payment tunai dan transfer",
+      "status": "implemented"
+    },
+    {
+      "id": "S-029",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Simpan transaksi ditahan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-030",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Buka transaksi ditahan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-031",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Scanner barcode",
+      "status": "implemented"
+    },
+    {
+      "id": "S-032",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Shortcut keyboard",
+      "status": "implemented"
+    },
+    {
+      "id": "S-033",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Grid produk favorit",
+      "status": "implemented"
+    },
+    {
+      "id": "S-034",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Filter kategori POS",
+      "status": "implemented"
+    },
+    {
+      "id": "S-035",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Nomor transaksi",
+      "status": "implemented"
+    },
+    {
+      "id": "S-036",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Staf kasir tercatat",
+      "status": "implemented"
+    },
+    {
+      "id": "S-037",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Kurangi stok otomatis",
+      "status": "implemented"
+    },
+    {
+      "id": "S-038",
+      "role": "owner-staff",
+      "module": "POS",
+      "name": "Riwayat transaksi hari ini",
+      "status": "implemented"
+    },
+    {
+      "id": "S-039",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Daftar pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-040",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Detail item dan rincian biaya",
+      "status": "implemented"
+    },
+    {
+      "id": "S-041",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Filter status",
+      "status": "implemented"
+    },
+    {
+      "id": "S-042",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Ubah status",
+      "status": "implemented"
+    },
+    {
+      "id": "S-043",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Timeline status",
+      "status": "implemented"
+    },
+    {
+      "id": "S-044",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Pembayaran tunai",
+      "status": "implemented"
+    },
+    {
+      "id": "S-045",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Pembayaran Midtrans",
+      "status": "implemented"
+    },
+    {
+      "id": "S-046",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Channel online dan POS",
+      "status": "implemented"
+    },
+    {
+      "id": "S-047",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Pencarian kode",
+      "status": "implemented"
+    },
+    {
+      "id": "S-048",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Cetak invoice PDF",
+      "status": "implemented"
+    },
+    {
+      "id": "S-049",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Cetak label",
+      "status": "implemented"
+    },
+    {
+      "id": "S-050",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Pembatalan dengan alasan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-051",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Refund dengan pengembalian stok",
+      "status": "implemented"
+    },
+    {
+      "id": "S-052",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Pengiriman kurir",
+      "status": "implemented"
+    },
+    {
+      "id": "S-053",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Resi dan tracking di akun",
+      "status": "implemented"
+    },
+    {
+      "id": "S-054",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Notifikasi WhatsApp",
+      "status": "implemented"
+    },
+    {
+      "id": "S-055",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Email status",
+      "status": "implemented"
+    },
+    {
+      "id": "S-056",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Retur",
+      "status": "implemented"
+    },
+    {
+      "id": "S-057",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Arsip",
+      "status": "implemented"
+    },
+    {
+      "id": "S-058",
+      "role": "owner-staff",
+      "module": "Pesanan",
+      "name": "Ekspor CSV",
+      "status": "implemented"
+    },
+    {
+      "id": "S-059",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Daftar stok",
+      "status": "implemented"
+    },
+    {
+      "id": "S-060",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Harga jual",
+      "status": "implemented"
+    },
+    {
+      "id": "S-061",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Ubah stok",
+      "status": "implemented"
+    },
+    {
+      "id": "S-062",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Ubah harga",
+      "status": "implemented"
+    },
+    {
+      "id": "S-063",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Indikator stok menipis",
+      "status": "implemented"
+    },
+    {
+      "id": "S-064",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Pencarian",
+      "status": "implemented"
+    },
+    {
+      "id": "S-065",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Filter kategori",
+      "status": "implemented"
+    },
+    {
+      "id": "S-066",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Total nilai stok",
+      "status": "implemented"
+    },
+    {
+      "id": "S-067",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Tambah produk",
+      "status": "implemented"
+    },
+    {
+      "id": "S-068",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Hapus produk",
+      "status": "implemented"
+    },
+    {
+      "id": "S-069",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Unggah foto per SKU",
+      "status": "implemented"
+    },
+    {
+      "id": "S-070",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Riwayat stok lewat audit log",
+      "status": "implemented"
+    },
+    {
+      "id": "S-071",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Stok masuk lewat transfer gudang",
+      "status": "implemented"
+    },
+    {
+      "id": "S-072",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Stok keluar lewat transfer gudang",
+      "status": "implemented"
+    },
+    {
+      "id": "S-073",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Barcode",
+      "status": "implemented"
+    },
+    {
+      "id": "S-074",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Multi gudang dan transfer stok",
+      "status": "implemented"
+    },
+    {
+      "id": "S-075",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Supplier",
+      "status": "implemented"
+    },
+    {
+      "id": "S-076",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Purchase order dan penerimaan barang",
+      "status": "implemented"
+    },
+    {
+      "id": "S-077",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Opname stok",
+      "status": "implemented"
+    },
+    {
+      "id": "S-078",
+      "role": "owner-staff",
+      "module": "Inventaris",
+      "name": "Notifikasi restock",
+      "status": "implemented"
+    },
+    {
+      "id": "S-079",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Daftar pelanggan dari pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-080",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Total belanja",
+      "status": "implemented"
+    },
+    {
+      "id": "S-081",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Jumlah pesanan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-082",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Kontak",
+      "status": "implemented"
+    },
+    {
+      "id": "S-083",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Pencarian",
+      "status": "implemented"
+    },
+    {
+      "id": "S-084",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Detail pelanggan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-085",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Catatan pelanggan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-086",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Segmentasi otomatis",
+      "status": "implemented"
+    },
+    {
+      "id": "S-087",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Poin loyalitas",
+      "status": "implemented"
+    },
+    {
+      "id": "S-088",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Riwayat build",
+      "status": "implemented"
+    },
+    {
+      "id": "S-089",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Ekspor",
+      "status": "implemented"
+    },
+    {
+      "id": "S-090",
+      "role": "owner-staff",
+      "module": "Pelanggan",
+      "name": "Hapus pelanggan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-091",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Halaman empat preset",
+      "status": "implemented"
+    },
+    {
+      "id": "S-092",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Total harga preset",
+      "status": "implemented"
+    },
+    {
+      "id": "S-093",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Daftar komponen preset",
+      "status": "implemented"
+    },
+    {
+      "id": "S-094",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Muat preset ke builder",
+      "status": "implemented"
+    },
+    {
+      "id": "S-095",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Editor preset",
+      "status": "implemented"
+    },
+    {
+      "id": "S-096",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Simpan preset baru",
+      "status": "implemented"
+    },
+    {
+      "id": "S-097",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Harga dinamis",
+      "status": "implemented"
+    },
+    {
+      "id": "S-098",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Publikasi preset",
+      "status": "implemented"
+    },
+    {
+      "id": "S-099",
+      "role": "owner-staff",
+      "module": "Preset",
+      "name": "Riwayat versi",
+      "status": "implemented"
+    },
+    {
+      "id": "S-100",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Ringkasan omzet",
+      "status": "implemented"
+    },
+    {
+      "id": "S-101",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Jumlah transaksi",
+      "status": "implemented"
+    },
+    {
+      "id": "S-102",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Rata-rata transaksi",
+      "status": "implemented"
+    },
+    {
+      "id": "S-103",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Produk terjual",
+      "status": "implemented"
+    },
+    {
+      "id": "S-104",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Status 250 fitur",
+      "status": "implemented"
+    },
+    {
+      "id": "S-105",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Progres implementasi",
+      "status": "implemented"
+    },
+    {
+      "id": "S-106",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Laporan markdown otomatis",
+      "status": "implemented"
+    },
+    {
+      "id": "S-107",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Filter tanggal",
+      "status": "implemented"
+    },
+    {
+      "id": "S-108",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Ekspor PDF",
+      "status": "implemented"
+    },
+    {
+      "id": "S-109",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Ekspor Excel",
+      "status": "implemented"
+    },
+    {
+      "id": "S-110",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Laba kotor dari HPP per SKU",
+      "status": "implemented"
+    },
+    {
+      "id": "S-111",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "HPP per SKU bisa diatur di inventaris",
+      "status": "implemented"
+    },
+    {
+      "id": "S-112",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Laporan per staff",
+      "status": "implemented"
+    },
+    {
+      "id": "S-113",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Laporan per kategori",
+      "status": "implemented"
+    },
+    {
+      "id": "S-114",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Grafik tren",
+      "status": "implemented"
+    },
+    {
+      "id": "S-115",
+      "role": "owner-staff",
+      "module": "Laporan",
+      "name": "Jadwal email laporan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-116",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Login tiga peran",
+      "status": "implemented"
+    },
+    {
+      "id": "S-117",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Session cookie",
+      "status": "implemented"
+    },
+    {
+      "id": "S-118",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Pembatasan halaman admin",
+      "status": "implemented"
+    },
+    {
+      "id": "S-119",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Tambah staff",
+      "status": "implemented"
+    },
+    {
+      "id": "S-120",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Nonaktifkan staff",
+      "status": "implemented"
+    },
+    {
+      "id": "S-121",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Ubah peran",
+      "status": "implemented"
+    },
+    {
+      "id": "S-122",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Reset kata sandi",
+      "status": "implemented"
+    },
+    {
+      "id": "S-123",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Audit log",
+      "status": "implemented"
+    },
+    {
+      "id": "S-124",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "Undangan email (akun langsung aktif)",
+      "status": "implemented"
+    },
+    {
+      "id": "S-125",
+      "role": "owner-staff",
+      "module": "Pengguna",
+      "name": "2FA TOTP untuk staff dan owner",
+      "status": "implemented"
+    },
+    {
+      "id": "S-126",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Profil toko",
+      "status": "implemented"
+    },
+    {
+      "id": "S-127",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Logo (URL)",
+      "status": "implemented"
+    },
+    {
+      "id": "S-128",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Rekening",
+      "status": "implemented"
+    },
+    {
+      "id": "S-129",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Pajak",
+      "status": "implemented"
+    },
+    {
+      "id": "S-130",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Ongkir",
+      "status": "implemented"
+    },
+    {
+      "id": "S-131",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Jam operasional",
+      "status": "implemented"
+    },
+    {
+      "id": "S-132",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Titik lokasi",
+      "status": "implemented"
+    },
+    {
+      "id": "S-133",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Template struk",
+      "status": "implemented"
+    },
+    {
+      "id": "S-134",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Nomor WhatsApp",
+      "status": "implemented"
+    },
+    {
+      "id": "S-135",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Mata uang",
+      "status": "implemented"
+    },
+    {
+      "id": "S-136",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Integrasi Midtrans",
+      "status": "implemented"
+    },
+    {
+      "id": "S-137",
+      "role": "owner-staff",
+      "module": "Pengaturan",
+      "name": "Integrasi Resend",
+      "status": "implemented"
+    },
+    {
+      "id": "S-138",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Session ditandatangani HMAC",
+      "status": "implemented"
+    },
+    {
+      "id": "S-139",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Cookie HttpOnly",
+      "status": "implemented"
+    },
+    {
+      "id": "S-140",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "SameSite Lax",
+      "status": "implemented"
+    },
+    {
+      "id": "S-141",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Peran dicek di server",
+      "status": "implemented"
+    },
+    {
+      "id": "S-142",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Rate limit OTP",
+      "status": "implemented"
+    },
+    {
+      "id": "S-143",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Proteksi CSRF: cek Origin dan Sec-Fetch-Site",
+      "status": "implemented"
+    },
+    {
+      "id": "S-144",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Kata sandi scrypt bersalt, hash lama dinaikkan",
+      "status": "implemented"
+    },
+    {
+      "id": "S-145",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Log aktivitas",
+      "status": "implemented"
+    },
+    {
+      "id": "S-146",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Backup database (unduh JSON)",
+      "status": "implemented"
+    },
+    {
+      "id": "S-147",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Retensi data",
+      "status": "implemented"
+    },
+    {
+      "id": "S-148",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "Verifikasi email wajib",
+      "status": "implemented"
+    },
+    {
+      "id": "S-149",
+      "role": "owner-staff",
+      "module": "Keamanan",
+      "name": "2FA staff",
+      "status": "implemented"
+    }
+  ],
+  "catalog": {
+    "components": 316,
+    "brands": 78,
+    "categories": 18,
+    "presets": [
+      {
+        "slug": "low-end",
+        "name": "Low End Starter",
+        "tier": "low",
+        "total": 10920000,
+        "totalLabel": "Rp 10.920.000"
+      },
+      {
+        "slug": "mid-end",
+        "name": "Mid End Sweet Spot",
+        "tier": "mid",
+        "total": 19900000,
+        "totalLabel": "Rp 19.900.000"
+      },
+      {
+        "slug": "high-end",
+        "name": "High End Performance",
+        "tier": "high",
+        "total": 36100000,
+        "totalLabel": "Rp 36.100.000"
+      },
+      {
+        "slug": "sultan",
+        "name": "Sultan Ultimate",
+        "tier": "sultan",
+        "total": 84700000,
+        "totalLabel": "Rp 84.700.000"
+      }
+    ],
+    "brandPerCategory": {
+      "cpu": 2,
+      "motherboard": 5,
+      "ram": 8,
+      "gpu": 2,
+      "ssd1": 11,
+      "ssd2": 7,
+      "psu": 14,
+      "case": 17,
+      "watercooling": 11,
+      "aircooling": 9,
+      "fan1": 12,
+      "fan2": 12,
+      "fan3": 12,
+      "mouse": 16,
+      "mousepad": 14,
+      "keyboard": 16,
+      "headset": 14,
+      "monitor": 16
+    }
+  }
+}

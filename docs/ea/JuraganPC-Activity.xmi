@@ -1,0 +1,967 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1">
+  <xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+  <uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+    <packagedElement xmi:type="uml:Package" xmi:id="EAPK_Activity" name="JuraganPC - Activity Checkout" visibility="public">
+    <packagedElement xmi:type="uml:Activity" xmi:id="EAID_ACTIVITY_CHECKOUT" name="Checkout dan Pembayaran" visibility="public">
+        <node xmi:type="uml:InitialNode" xmi:id="EAID_ACT_START" name="Mulai"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_OPEN" name="Buka halaman checkout"/>
+        <node xmi:type="uml:DecisionNode" xmi:id="EAID_ACT_LOGIN_CHECK" name="Sudah masuk?"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_LOGIN" name="Masuk atau daftar akun"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_VALIDATE" name="Validasi item dan stok"/>
+        <node xmi:type="uml:DecisionNode" xmi:id="EAID_ACT_STOCK_CHECK" name="Stok cukup?"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_ERROR" name="Tampilkan pesan stok"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_RESERVE" name="Buat pesanan dan kurangi stok"/>
+        <node xmi:type="uml:DecisionNode" xmi:id="EAID_ACT_METHOD" name="Pilih metode bayar"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_CASH" name="Catat pembayaran tunai"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_SNAP" name="Buat transaksi Midtrans"/>
+        <node xmi:type="uml:DecisionNode" xmi:id="EAID_ACT_PAY_CHECK" name="Pembayaran lunas?"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_PAID" name="Ubah status menjadi dibayar"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_EMAIL" name="Kirim email status"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="EAID_ACT_DONE" name="Tampilkan halaman sukses"/>
+        <node xmi:type="uml:ActivityFinalNode" xmi:id="EAID_ACT_END" name="Selesai"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F1" source="EAID_ACT_START" target="EAID_ACT_OPEN"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F2" source="EAID_ACT_OPEN" target="EAID_ACT_LOGIN_CHECK"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F3" source="EAID_ACT_LOGIN_CHECK" target="EAID_ACT_LOGIN"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F4" source="EAID_ACT_LOGIN_CHECK" target="EAID_ACT_VALIDATE"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F5" source="EAID_ACT_LOGIN" target="EAID_ACT_VALIDATE"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F6" source="EAID_ACT_VALIDATE" target="EAID_ACT_STOCK_CHECK"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F7" source="EAID_ACT_STOCK_CHECK" target="EAID_ACT_ERROR"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F8" source="EAID_ACT_ERROR" target="EAID_ACT_OPEN"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F9" source="EAID_ACT_STOCK_CHECK" target="EAID_ACT_RESERVE"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F10" source="EAID_ACT_RESERVE" target="EAID_ACT_METHOD"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F11" source="EAID_ACT_METHOD" target="EAID_ACT_CASH"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F12" source="EAID_ACT_METHOD" target="EAID_ACT_SNAP"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F13" source="EAID_ACT_CASH" target="EAID_ACT_PAID"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F14" source="EAID_ACT_SNAP" target="EAID_ACT_PAY_CHECK"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F15" source="EAID_ACT_PAY_CHECK" target="EAID_ACT_PAID"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F16" source="EAID_ACT_PAY_CHECK" target="EAID_ACT_SNAP"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F17" source="EAID_ACT_PAID" target="EAID_ACT_EMAIL"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F18" source="EAID_ACT_EMAIL" target="EAID_ACT_DONE"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="EAID_LINK_F19" source="EAID_ACT_DONE" target="EAID_ACT_END"/>
+    </packagedElement>
+    </packagedElement>
+  </uml:Model>
+  <xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+    <elements>
+    <element xmi:idref="EAPK_Activity" xmi:type="uml:Package" name="JuraganPC - Activity Checkout" scope="public">
+      <model package2="EAPK_Activity" package="EAPK_ROOT_JPC" tpos="0" ea_localid="1" ea_eleType="package"/>
+      <properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <packageproperties version="1.0"/>
+    </element>
+    <element xmi:idref="EAID_ACT_START" xmi:type="uml:InitialNode" name="Mulai" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="10" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Initial" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Initial"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F1" start="EAID_ACT_START" end="EAID_ACT_OPEN"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_OPEN" xmi:type="uml:OpaqueAction" name="Buka halaman checkout" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="11" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F1" start="EAID_ACT_START" end="EAID_ACT_OPEN"/>
+        <ControlFlow xmi:id="EAID_LINK_F2" start="EAID_ACT_OPEN" end="EAID_ACT_LOGIN_CHECK"/>
+        <ControlFlow xmi:id="EAID_LINK_F8" start="EAID_ACT_ERROR" end="EAID_ACT_OPEN"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_LOGIN_CHECK" xmi:type="uml:DecisionNode" name="Sudah masuk?" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="12" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Decision" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Decision"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F2" start="EAID_ACT_OPEN" end="EAID_ACT_LOGIN_CHECK"/>
+        <ControlFlow xmi:id="EAID_LINK_F3" start="EAID_ACT_LOGIN_CHECK" end="EAID_ACT_LOGIN"/>
+        <ControlFlow xmi:id="EAID_LINK_F4" start="EAID_ACT_LOGIN_CHECK" end="EAID_ACT_VALIDATE"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_LOGIN" xmi:type="uml:OpaqueAction" name="Masuk atau daftar akun" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="13" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F3" start="EAID_ACT_LOGIN_CHECK" end="EAID_ACT_LOGIN"/>
+        <ControlFlow xmi:id="EAID_LINK_F5" start="EAID_ACT_LOGIN" end="EAID_ACT_VALIDATE"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_VALIDATE" xmi:type="uml:OpaqueAction" name="Validasi item dan stok" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="14" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F4" start="EAID_ACT_LOGIN_CHECK" end="EAID_ACT_VALIDATE"/>
+        <ControlFlow xmi:id="EAID_LINK_F5" start="EAID_ACT_LOGIN" end="EAID_ACT_VALIDATE"/>
+        <ControlFlow xmi:id="EAID_LINK_F6" start="EAID_ACT_VALIDATE" end="EAID_ACT_STOCK_CHECK"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_STOCK_CHECK" xmi:type="uml:DecisionNode" name="Stok cukup?" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="15" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Decision" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Decision"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F6" start="EAID_ACT_VALIDATE" end="EAID_ACT_STOCK_CHECK"/>
+        <ControlFlow xmi:id="EAID_LINK_F7" start="EAID_ACT_STOCK_CHECK" end="EAID_ACT_ERROR"/>
+        <ControlFlow xmi:id="EAID_LINK_F9" start="EAID_ACT_STOCK_CHECK" end="EAID_ACT_RESERVE"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_ERROR" xmi:type="uml:OpaqueAction" name="Tampilkan pesan stok" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="16" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F7" start="EAID_ACT_STOCK_CHECK" end="EAID_ACT_ERROR"/>
+        <ControlFlow xmi:id="EAID_LINK_F8" start="EAID_ACT_ERROR" end="EAID_ACT_OPEN"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_RESERVE" xmi:type="uml:OpaqueAction" name="Buat pesanan dan kurangi stok" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="17" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F9" start="EAID_ACT_STOCK_CHECK" end="EAID_ACT_RESERVE"/>
+        <ControlFlow xmi:id="EAID_LINK_F10" start="EAID_ACT_RESERVE" end="EAID_ACT_METHOD"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_METHOD" xmi:type="uml:DecisionNode" name="Pilih metode bayar" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="18" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Decision" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Decision"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F10" start="EAID_ACT_RESERVE" end="EAID_ACT_METHOD"/>
+        <ControlFlow xmi:id="EAID_LINK_F11" start="EAID_ACT_METHOD" end="EAID_ACT_CASH"/>
+        <ControlFlow xmi:id="EAID_LINK_F12" start="EAID_ACT_METHOD" end="EAID_ACT_SNAP"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_CASH" xmi:type="uml:OpaqueAction" name="Catat pembayaran tunai" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="19" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F11" start="EAID_ACT_METHOD" end="EAID_ACT_CASH"/>
+        <ControlFlow xmi:id="EAID_LINK_F13" start="EAID_ACT_CASH" end="EAID_ACT_PAID"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_SNAP" xmi:type="uml:OpaqueAction" name="Buat transaksi Midtrans" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="20" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F12" start="EAID_ACT_METHOD" end="EAID_ACT_SNAP"/>
+        <ControlFlow xmi:id="EAID_LINK_F14" start="EAID_ACT_SNAP" end="EAID_ACT_PAY_CHECK"/>
+        <ControlFlow xmi:id="EAID_LINK_F16" start="EAID_ACT_PAY_CHECK" end="EAID_ACT_SNAP"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_PAY_CHECK" xmi:type="uml:DecisionNode" name="Pembayaran lunas?" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="21" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Decision" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Decision"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F14" start="EAID_ACT_SNAP" end="EAID_ACT_PAY_CHECK"/>
+        <ControlFlow xmi:id="EAID_LINK_F15" start="EAID_ACT_PAY_CHECK" end="EAID_ACT_PAID"/>
+        <ControlFlow xmi:id="EAID_LINK_F16" start="EAID_ACT_PAY_CHECK" end="EAID_ACT_SNAP"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_PAID" xmi:type="uml:OpaqueAction" name="Ubah status menjadi dibayar" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="22" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F13" start="EAID_ACT_CASH" end="EAID_ACT_PAID"/>
+        <ControlFlow xmi:id="EAID_LINK_F15" start="EAID_ACT_PAY_CHECK" end="EAID_ACT_PAID"/>
+        <ControlFlow xmi:id="EAID_LINK_F17" start="EAID_ACT_PAID" end="EAID_ACT_EMAIL"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_EMAIL" xmi:type="uml:OpaqueAction" name="Kirim email status" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="23" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F17" start="EAID_ACT_PAID" end="EAID_ACT_EMAIL"/>
+        <ControlFlow xmi:id="EAID_LINK_F18" start="EAID_ACT_EMAIL" end="EAID_ACT_DONE"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_DONE" xmi:type="uml:OpaqueAction" name="Tampilkan halaman sukses" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="24" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Action" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Action"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F18" start="EAID_ACT_EMAIL" end="EAID_ACT_DONE"/>
+        <ControlFlow xmi:id="EAID_LINK_F19" start="EAID_ACT_DONE" end="EAID_ACT_END"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_END" xmi:type="uml:ActivityFinalNode" name="Selesai" scope="public">
+      <model package="EAPK_Activity" tpos="0" ea_localid="25" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Final" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Final"/>
+      <links>
+        <ControlFlow xmi:id="EAID_LINK_F19" start="EAID_ACT_DONE" end="EAID_ACT_END"/>
+      </links>
+    </element>
+    </elements>
+    <connectors>
+    <connector xmi:idref="EAID_LINK_F1">
+      <source xmi:idref="EAID_ACT_START">
+        <model ea_localid="10" type="Initial" name="Mulai"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_OPEN">
+        <model ea_localid="11" type="Action" name="Buka halaman checkout"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F2">
+      <source xmi:idref="EAID_ACT_OPEN">
+        <model ea_localid="11" type="Action" name="Buka halaman checkout"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_LOGIN_CHECK">
+        <model ea_localid="12" type="Decision" name="Sudah masuk?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F3">
+      <source xmi:idref="EAID_ACT_LOGIN_CHECK">
+        <model ea_localid="12" type="Decision" name="Sudah masuk?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_LOGIN">
+        <model ea_localid="13" type="Action" name="Masuk atau daftar akun"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties name="Tidak" ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F4">
+      <source xmi:idref="EAID_ACT_LOGIN_CHECK">
+        <model ea_localid="12" type="Decision" name="Sudah masuk?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_VALIDATE">
+        <model ea_localid="14" type="Action" name="Validasi item dan stok"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties name="Ya" ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F5">
+      <source xmi:idref="EAID_ACT_LOGIN">
+        <model ea_localid="13" type="Action" name="Masuk atau daftar akun"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_VALIDATE">
+        <model ea_localid="14" type="Action" name="Validasi item dan stok"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F6">
+      <source xmi:idref="EAID_ACT_VALIDATE">
+        <model ea_localid="14" type="Action" name="Validasi item dan stok"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_STOCK_CHECK">
+        <model ea_localid="15" type="Decision" name="Stok cukup?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F7">
+      <source xmi:idref="EAID_ACT_STOCK_CHECK">
+        <model ea_localid="15" type="Decision" name="Stok cukup?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_ERROR">
+        <model ea_localid="16" type="Action" name="Tampilkan pesan stok"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties name="Tidak" ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F8">
+      <source xmi:idref="EAID_ACT_ERROR">
+        <model ea_localid="16" type="Action" name="Tampilkan pesan stok"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_OPEN">
+        <model ea_localid="11" type="Action" name="Buka halaman checkout"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F9">
+      <source xmi:idref="EAID_ACT_STOCK_CHECK">
+        <model ea_localid="15" type="Decision" name="Stok cukup?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_RESERVE">
+        <model ea_localid="17" type="Action" name="Buat pesanan dan kurangi stok"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties name="Ya" ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F10">
+      <source xmi:idref="EAID_ACT_RESERVE">
+        <model ea_localid="17" type="Action" name="Buat pesanan dan kurangi stok"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_METHOD">
+        <model ea_localid="18" type="Decision" name="Pilih metode bayar"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F11">
+      <source xmi:idref="EAID_ACT_METHOD">
+        <model ea_localid="18" type="Decision" name="Pilih metode bayar"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_CASH">
+        <model ea_localid="19" type="Action" name="Catat pembayaran tunai"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties name="Tunai" ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F12">
+      <source xmi:idref="EAID_ACT_METHOD">
+        <model ea_localid="18" type="Decision" name="Pilih metode bayar"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_SNAP">
+        <model ea_localid="20" type="Action" name="Buat transaksi Midtrans"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties name="Midtrans" ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F13">
+      <source xmi:idref="EAID_ACT_CASH">
+        <model ea_localid="19" type="Action" name="Catat pembayaran tunai"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_PAID">
+        <model ea_localid="22" type="Action" name="Ubah status menjadi dibayar"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F14">
+      <source xmi:idref="EAID_ACT_SNAP">
+        <model ea_localid="20" type="Action" name="Buat transaksi Midtrans"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_PAY_CHECK">
+        <model ea_localid="21" type="Decision" name="Pembayaran lunas?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F15">
+      <source xmi:idref="EAID_ACT_PAY_CHECK">
+        <model ea_localid="21" type="Decision" name="Pembayaran lunas?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_PAID">
+        <model ea_localid="22" type="Action" name="Ubah status menjadi dibayar"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties name="Ya" ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F16">
+      <source xmi:idref="EAID_ACT_PAY_CHECK">
+        <model ea_localid="21" type="Decision" name="Pembayaran lunas?"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_SNAP">
+        <model ea_localid="20" type="Action" name="Buat transaksi Midtrans"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties name="Belum" ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F17">
+      <source xmi:idref="EAID_ACT_PAID">
+        <model ea_localid="22" type="Action" name="Ubah status menjadi dibayar"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_EMAIL">
+        <model ea_localid="23" type="Action" name="Kirim email status"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F18">
+      <source xmi:idref="EAID_ACT_EMAIL">
+        <model ea_localid="23" type="Action" name="Kirim email status"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_DONE">
+        <model ea_localid="24" type="Action" name="Tampilkan halaman sukses"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_F19">
+      <source xmi:idref="EAID_ACT_DONE">
+        <model ea_localid="24" type="Action" name="Tampilkan halaman sukses"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_END">
+        <model ea_localid="25" type="Final" name="Selesai"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="102"/>
+      <properties ea_type="ControlFlow" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    </connectors>
+    <primitivetypes>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPrimitiveTypesPackage" name="EA_PrimitiveTypes_Package" visibility="public"/>
+    </primitivetypes>
+    <profiles/>
+    <diagrams>
+      <diagram xmi:id="EAID_DG_000102_JPC">
+        <model package="EAPK_Activity" localID="1" owner="EAPK_Activity"/>
+        <properties name="Activity Checkout dan Pembayaran" type="Activity"/>
+        <project author="JuraganPC" version="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00"/>
+        <style1 value="ShowPrivate=1;ShowProtected=1;ShowPublic=1;HideRelationships=0;Locked=0;Border=1;HighlightForeign=1;PackageContents=1;ShowDetails=0;Orientation=P;Zoom=100;ShowTags=0;ShowShape=1;ConnectorNotation=UML 2.1;"/>
+        <style2 value="ExcludeRTF=0;DocAll=0;HideQuals=0;SeqTopMargin=50;SwimlanesActive=1;MatrixActive=0;Theme=:119;SuppressedCompartments=;"/>
+        <swimlanes value="locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;"/>
+        <matrixitems value="locked=false;matrixactive=false;swimlanesactive=true;kanbanactive=false;width=1;clrLine=0;"/>
+        <extendedProperties/>
+        <elements>
+          <element geometry="Left=600;Top=30;Right=640;Bottom=70;" subject="EAID_ACT_START" seqno="0" style=""/>
+          <element geometry="Left=550;Top=110;Right=760;Bottom=166;" subject="EAID_ACT_OPEN" seqno="0" style=""/>
+          <element geometry="Left=580;Top=210;Right=720;Bottom=280;" subject="EAID_ACT_LOGIN_CHECK" seqno="0" style=""/>
+          <element geometry="Left=280;Top=220;Right=490;Bottom=276;" subject="EAID_ACT_LOGIN" seqno="0" style=""/>
+          <element geometry="Left=550;Top=320;Right=760;Bottom=376;" subject="EAID_ACT_VALIDATE" seqno="0" style=""/>
+          <element geometry="Left=580;Top=410;Right=720;Bottom=480;" subject="EAID_ACT_STOCK_CHECK" seqno="0" style=""/>
+          <element geometry="Left=280;Top=420;Right=490;Bottom=476;" subject="EAID_ACT_ERROR" seqno="0" style=""/>
+          <element geometry="Left=550;Top=520;Right=760;Bottom=576;" subject="EAID_ACT_RESERVE" seqno="0" style=""/>
+          <element geometry="Left=580;Top=610;Right=720;Bottom=680;" subject="EAID_ACT_METHOD" seqno="0" style=""/>
+          <element geometry="Left=280;Top=620;Right=490;Bottom=676;" subject="EAID_ACT_CASH" seqno="0" style=""/>
+          <element geometry="Left=840;Top=620;Right=1050;Bottom=676;" subject="EAID_ACT_SNAP" seqno="0" style=""/>
+          <element geometry="Left=580;Top=720;Right=720;Bottom=790;" subject="EAID_ACT_PAY_CHECK" seqno="0" style=""/>
+          <element geometry="Left=550;Top=820;Right=760;Bottom=876;" subject="EAID_ACT_PAID" seqno="0" style=""/>
+          <element geometry="Left=550;Top=920;Right=760;Bottom=976;" subject="EAID_ACT_EMAIL" seqno="0" style=""/>
+          <element geometry="Left=550;Top=1020;Right=760;Bottom=1076;" subject="EAID_ACT_DONE" seqno="0" style=""/>
+          <element geometry="Left=600;Top=1120;Right=640;Bottom=1160;" subject="EAID_ACT_END" seqno="0" style=""/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F1" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F2" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F3" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F4" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F5" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F6" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F7" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F8" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F9" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F10" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F11" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F12" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F13" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F14" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F15" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F16" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F17" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F18" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_F19" style=";Hidden=0;"/>
+        </elements>
+      </diagram>
+    </diagrams>
+  </xmi:Extension>
+</xmi:XMI>

@@ -1,0 +1,1175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1">
+  <xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+  <uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+    <packagedElement xmi:type="uml:Package" xmi:id="EAPK_UseCase" name="JuraganPC - Use Case" visibility="public">
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_ACT_CUSTOMER" name="Customer" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_ACT_STAFF" name="Staff" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_ACT_OWNER" name="Owner" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_ACT_MIDTRANS" name="Midtrans" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_ACT_RESEND" name="Resend Email" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_REGISTER" name="Daftar dan verifikasi email" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_LOGIN" name="Masuk akun" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_CATALOG" name="Lihat katalog dan detail produk" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_BUILD" name="Simulasi rakit dan cek kompatibilitas" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_CHECKOUT" name="Checkout dan pilih pengiriman" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_TRACK" name="Pantau status pesanan" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_WISHLIST" name="Kelola wishlist dan rakitan" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_POS" name="Transaksi POS" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_ORDERS" name="Proses pesanan dan retur" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_INVENTORY" name="Kelola inventaris dan gudang" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_CUSTOMERS" name="Kelola pelanggan" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_PAY" name="Bayar pesanan" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_EMAIL" name="Kirim email transaksi" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_DASHBOARD" name="Lihat dashboard dan target" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_REPORTS" name="Lihat laporan penjualan" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_PRESETS" name="Kelola preset dan produk" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_STAFF" name="Kelola staff dan keamanan" visibility="public">
+          </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_UC_SETTINGS" name="Atur toko dan integrasi" visibility="public">
+          </packagedElement>
+    </packagedElement>
+  </uml:Model>
+  <xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+    <elements>
+    <element xmi:idref="EAPK_UseCase" xmi:type="uml:Package" name="JuraganPC - Use Case" scope="public">
+      <model package2="EAPK_UseCase" package="EAPK_ROOT_JPC" tpos="0" ea_localid="1" ea_eleType="package"/>
+      <properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <packageproperties version="1.0"/>
+    </element>
+    <element xmi:idref="EAID_ACT_CUSTOMER" xmi:type="uml:Actor" name="Customer" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="10" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Actor" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Actor"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_REGISTER" start="EAID_ACT_CUSTOMER" end="EAID_UC_REGISTER"/>
+        <Association xmi:id="EAID_LINK_C_LOGIN" start="EAID_ACT_CUSTOMER" end="EAID_UC_LOGIN"/>
+        <Association xmi:id="EAID_LINK_C_CATALOG" start="EAID_ACT_CUSTOMER" end="EAID_UC_CATALOG"/>
+        <Association xmi:id="EAID_LINK_C_BUILD" start="EAID_ACT_CUSTOMER" end="EAID_UC_BUILD"/>
+        <Association xmi:id="EAID_LINK_C_CHECKOUT" start="EAID_ACT_CUSTOMER" end="EAID_UC_CHECKOUT"/>
+        <Association xmi:id="EAID_LINK_C_TRACK" start="EAID_ACT_CUSTOMER" end="EAID_UC_TRACK"/>
+        <Association xmi:id="EAID_LINK_C_WISHLIST" start="EAID_ACT_CUSTOMER" end="EAID_UC_WISHLIST"/>
+        <Association xmi:id="EAID_LINK_C_PAY" start="EAID_ACT_CUSTOMER" end="EAID_UC_PAY"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_STAFF" xmi:type="uml:Actor" name="Staff" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="11" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Actor" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Actor"/>
+      <links>
+        <Association xmi:id="EAID_LINK_S_POS" start="EAID_ACT_STAFF" end="EAID_UC_POS"/>
+        <Association xmi:id="EAID_LINK_S_ORDERS" start="EAID_ACT_STAFF" end="EAID_UC_ORDERS"/>
+        <Association xmi:id="EAID_LINK_S_INVENTORY" start="EAID_ACT_STAFF" end="EAID_UC_INVENTORY"/>
+        <Association xmi:id="EAID_LINK_S_CUSTOMERS" start="EAID_ACT_STAFF" end="EAID_UC_CUSTOMERS"/>
+        <Association xmi:id="EAID_LINK_S_TRACK" start="EAID_ACT_STAFF" end="EAID_UC_TRACK"/>
+        <Association xmi:id="EAID_LINK_S_PAY" start="EAID_ACT_STAFF" end="EAID_UC_PAY"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_OWNER" xmi:type="uml:Actor" name="Owner" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="12" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Actor" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Actor"/>
+      <links>
+        <Association xmi:id="EAID_LINK_O_DASHBOARD" start="EAID_ACT_OWNER" end="EAID_UC_DASHBOARD"/>
+        <Association xmi:id="EAID_LINK_O_REPORTS" start="EAID_ACT_OWNER" end="EAID_UC_REPORTS"/>
+        <Association xmi:id="EAID_LINK_O_PRESETS" start="EAID_ACT_OWNER" end="EAID_UC_PRESETS"/>
+        <Association xmi:id="EAID_LINK_O_STAFF" start="EAID_ACT_OWNER" end="EAID_UC_STAFF"/>
+        <Association xmi:id="EAID_LINK_O_SETTINGS" start="EAID_ACT_OWNER" end="EAID_UC_SETTINGS"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_MIDTRANS" xmi:type="uml:Actor" name="Midtrans" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="13" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Actor" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Actor"/>
+      <links>
+        <Association xmi:id="EAID_LINK_PAY_MIDTRANS" start="EAID_UC_PAY" end="EAID_ACT_MIDTRANS"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_ACT_RESEND" xmi:type="uml:Actor" name="Resend Email" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="14" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Actor" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Actor"/>
+      <links>
+        <Association xmi:id="EAID_LINK_EMAIL_RESEND" start="EAID_UC_EMAIL" end="EAID_ACT_RESEND"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_REGISTER" xmi:type="uml:UseCase" name="Daftar dan verifikasi email" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="15" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_REGISTER" start="EAID_ACT_CUSTOMER" end="EAID_UC_REGISTER"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_LOGIN" xmi:type="uml:UseCase" name="Masuk akun" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="16" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_LOGIN" start="EAID_ACT_CUSTOMER" end="EAID_UC_LOGIN"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_CATALOG" xmi:type="uml:UseCase" name="Lihat katalog dan detail produk" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="17" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_CATALOG" start="EAID_ACT_CUSTOMER" end="EAID_UC_CATALOG"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_BUILD" xmi:type="uml:UseCase" name="Simulasi rakit dan cek kompatibilitas" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="18" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_BUILD" start="EAID_ACT_CUSTOMER" end="EAID_UC_BUILD"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_CHECKOUT" xmi:type="uml:UseCase" name="Checkout dan pilih pengiriman" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="19" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_CHECKOUT" start="EAID_ACT_CUSTOMER" end="EAID_UC_CHECKOUT"/>
+        <Dependency xmi:id="EAID_LINK_CHECKOUT_PAY" start="EAID_UC_CHECKOUT" end="EAID_UC_PAY"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_TRACK" xmi:type="uml:UseCase" name="Pantau status pesanan" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="20" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_TRACK" start="EAID_ACT_CUSTOMER" end="EAID_UC_TRACK"/>
+        <Association xmi:id="EAID_LINK_S_TRACK" start="EAID_ACT_STAFF" end="EAID_UC_TRACK"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_WISHLIST" xmi:type="uml:UseCase" name="Kelola wishlist dan rakitan" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="21" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_WISHLIST" start="EAID_ACT_CUSTOMER" end="EAID_UC_WISHLIST"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_POS" xmi:type="uml:UseCase" name="Transaksi POS" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="22" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_S_POS" start="EAID_ACT_STAFF" end="EAID_UC_POS"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_ORDERS" xmi:type="uml:UseCase" name="Proses pesanan dan retur" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="23" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_S_ORDERS" start="EAID_ACT_STAFF" end="EAID_UC_ORDERS"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_INVENTORY" xmi:type="uml:UseCase" name="Kelola inventaris dan gudang" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="24" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_S_INVENTORY" start="EAID_ACT_STAFF" end="EAID_UC_INVENTORY"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_CUSTOMERS" xmi:type="uml:UseCase" name="Kelola pelanggan" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="25" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_S_CUSTOMERS" start="EAID_ACT_STAFF" end="EAID_UC_CUSTOMERS"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_PAY" xmi:type="uml:UseCase" name="Bayar pesanan" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="26" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_C_PAY" start="EAID_ACT_CUSTOMER" end="EAID_UC_PAY"/>
+        <Association xmi:id="EAID_LINK_S_PAY" start="EAID_ACT_STAFF" end="EAID_UC_PAY"/>
+        <Association xmi:id="EAID_LINK_PAY_MIDTRANS" start="EAID_UC_PAY" end="EAID_ACT_MIDTRANS"/>
+        <Dependency xmi:id="EAID_LINK_CHECKOUT_PAY" start="EAID_UC_CHECKOUT" end="EAID_UC_PAY"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_EMAIL" xmi:type="uml:UseCase" name="Kirim email transaksi" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="27" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_EMAIL_RESEND" start="EAID_UC_EMAIL" end="EAID_ACT_RESEND"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_DASHBOARD" xmi:type="uml:UseCase" name="Lihat dashboard dan target" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="28" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_O_DASHBOARD" start="EAID_ACT_OWNER" end="EAID_UC_DASHBOARD"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_REPORTS" xmi:type="uml:UseCase" name="Lihat laporan penjualan" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="29" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_O_REPORTS" start="EAID_ACT_OWNER" end="EAID_UC_REPORTS"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_PRESETS" xmi:type="uml:UseCase" name="Kelola preset dan produk" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="30" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_O_PRESETS" start="EAID_ACT_OWNER" end="EAID_UC_PRESETS"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_STAFF" xmi:type="uml:UseCase" name="Kelola staff dan keamanan" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="31" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_O_STAFF" start="EAID_ACT_OWNER" end="EAID_UC_STAFF"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_UC_SETTINGS" xmi:type="uml:UseCase" name="Atur toko dan integrasi" scope="public">
+      <model package="EAPK_UseCase" tpos="0" ea_localid="32" ea_eleType="element"/>
+      <properties isSpecification="false" sType="UseCase" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="UseCase"/>
+      <links>
+        <Association xmi:id="EAID_LINK_O_SETTINGS" start="EAID_ACT_OWNER" end="EAID_UC_SETTINGS"/>
+      </links>
+    </element>
+    </elements>
+    <connectors>
+    <connector xmi:idref="EAID_LINK_C_REGISTER">
+      <source xmi:idref="EAID_ACT_CUSTOMER">
+        <model ea_localid="10" type="Actor" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_REGISTER">
+        <model ea_localid="15" type="UseCase" name="Daftar dan verifikasi email"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_C_LOGIN">
+      <source xmi:idref="EAID_ACT_CUSTOMER">
+        <model ea_localid="10" type="Actor" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_LOGIN">
+        <model ea_localid="16" type="UseCase" name="Masuk akun"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_C_CATALOG">
+      <source xmi:idref="EAID_ACT_CUSTOMER">
+        <model ea_localid="10" type="Actor" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_CATALOG">
+        <model ea_localid="17" type="UseCase" name="Lihat katalog dan detail produk"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_C_BUILD">
+      <source xmi:idref="EAID_ACT_CUSTOMER">
+        <model ea_localid="10" type="Actor" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_BUILD">
+        <model ea_localid="18" type="UseCase" name="Simulasi rakit dan cek kompatibilitas"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_C_CHECKOUT">
+      <source xmi:idref="EAID_ACT_CUSTOMER">
+        <model ea_localid="10" type="Actor" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_CHECKOUT">
+        <model ea_localid="19" type="UseCase" name="Checkout dan pilih pengiriman"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_C_TRACK">
+      <source xmi:idref="EAID_ACT_CUSTOMER">
+        <model ea_localid="10" type="Actor" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_TRACK">
+        <model ea_localid="20" type="UseCase" name="Pantau status pesanan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_C_WISHLIST">
+      <source xmi:idref="EAID_ACT_CUSTOMER">
+        <model ea_localid="10" type="Actor" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_WISHLIST">
+        <model ea_localid="21" type="UseCase" name="Kelola wishlist dan rakitan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_C_PAY">
+      <source xmi:idref="EAID_ACT_CUSTOMER">
+        <model ea_localid="10" type="Actor" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_PAY">
+        <model ea_localid="26" type="UseCase" name="Bayar pesanan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_S_POS">
+      <source xmi:idref="EAID_ACT_STAFF">
+        <model ea_localid="11" type="Actor" name="Staff"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_POS">
+        <model ea_localid="22" type="UseCase" name="Transaksi POS"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_S_ORDERS">
+      <source xmi:idref="EAID_ACT_STAFF">
+        <model ea_localid="11" type="Actor" name="Staff"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_ORDERS">
+        <model ea_localid="23" type="UseCase" name="Proses pesanan dan retur"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_S_INVENTORY">
+      <source xmi:idref="EAID_ACT_STAFF">
+        <model ea_localid="11" type="Actor" name="Staff"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_INVENTORY">
+        <model ea_localid="24" type="UseCase" name="Kelola inventaris dan gudang"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_S_CUSTOMERS">
+      <source xmi:idref="EAID_ACT_STAFF">
+        <model ea_localid="11" type="Actor" name="Staff"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_CUSTOMERS">
+        <model ea_localid="25" type="UseCase" name="Kelola pelanggan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_S_TRACK">
+      <source xmi:idref="EAID_ACT_STAFF">
+        <model ea_localid="11" type="Actor" name="Staff"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_TRACK">
+        <model ea_localid="20" type="UseCase" name="Pantau status pesanan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_S_PAY">
+      <source xmi:idref="EAID_ACT_STAFF">
+        <model ea_localid="11" type="Actor" name="Staff"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_PAY">
+        <model ea_localid="26" type="UseCase" name="Bayar pesanan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_O_DASHBOARD">
+      <source xmi:idref="EAID_ACT_OWNER">
+        <model ea_localid="12" type="Actor" name="Owner"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_DASHBOARD">
+        <model ea_localid="28" type="UseCase" name="Lihat dashboard dan target"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_O_REPORTS">
+      <source xmi:idref="EAID_ACT_OWNER">
+        <model ea_localid="12" type="Actor" name="Owner"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_REPORTS">
+        <model ea_localid="29" type="UseCase" name="Lihat laporan penjualan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_O_PRESETS">
+      <source xmi:idref="EAID_ACT_OWNER">
+        <model ea_localid="12" type="Actor" name="Owner"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_PRESETS">
+        <model ea_localid="30" type="UseCase" name="Kelola preset dan produk"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_O_STAFF">
+      <source xmi:idref="EAID_ACT_OWNER">
+        <model ea_localid="12" type="Actor" name="Owner"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_STAFF">
+        <model ea_localid="31" type="UseCase" name="Kelola staff dan keamanan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_O_SETTINGS">
+      <source xmi:idref="EAID_ACT_OWNER">
+        <model ea_localid="12" type="Actor" name="Owner"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_SETTINGS">
+        <model ea_localid="32" type="UseCase" name="Atur toko dan integrasi"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_PAY_MIDTRANS">
+      <source xmi:idref="EAID_UC_PAY">
+        <model ea_localid="26" type="UseCase" name="Bayar pesanan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_MIDTRANS">
+        <model ea_localid="13" type="Actor" name="Midtrans"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_EMAIL_RESEND">
+      <source xmi:idref="EAID_UC_EMAIL">
+        <model ea_localid="27" type="UseCase" name="Kirim email transaksi"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_ACT_RESEND">
+        <model ea_localid="14" type="Actor" name="Resend Email"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties ea_type="Association" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_CHECKOUT_PAY">
+      <source xmi:idref="EAID_UC_CHECKOUT">
+        <model ea_localid="19" type="UseCase" name="Checkout dan pilih pengiriman"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_UC_PAY">
+        <model ea_localid="26" type="UseCase" name="Bayar pesanan"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="1"/>
+      <properties name="include" ea_type="Dependency" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+      <labels />
+      <extendedProperties virtualInheritance="0"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    </connectors>
+    <primitivetypes>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPrimitiveTypesPackage" name="EA_PrimitiveTypes_Package" visibility="public"/>
+    </primitivetypes>
+    <profiles/>
+    <diagrams>
+      <diagram xmi:id="EAID_DG_000001_JPC">
+        <model package="EAPK_UseCase" localID="1" owner="EAPK_UseCase"/>
+        <properties name="Use Case JuraganPC" type="Use Case"/>
+        <project author="JuraganPC" version="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00"/>
+        <style1 value="ShowPrivate=1;ShowProtected=1;ShowPublic=1;HideRelationships=0;Locked=0;Border=1;HighlightForeign=1;PackageContents=1;ShowDetails=0;Orientation=P;Zoom=100;ShowTags=0;ShowShape=1;ConnectorNotation=UML 2.1;"/>
+        <style2 value="ExcludeRTF=0;DocAll=0;HideQuals=0;SeqTopMargin=50;SwimlanesActive=1;MatrixActive=0;Theme=:119;SuppressedCompartments=;"/>
+        <swimlanes value="locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;"/>
+        <matrixitems value="locked=false;matrixactive=false;swimlanesactive=true;kanbanactive=false;width=1;clrLine=0;"/>
+        <extendedProperties/>
+        <elements>
+          <element geometry="Left=40;Top=240;Right=130;Bottom=330;" subject="EAID_ACT_CUSTOMER" seqno="0" style=""/>
+          <element geometry="Left=40;Top=470;Right=130;Bottom=560;" subject="EAID_ACT_STAFF" seqno="0" style=""/>
+          <element geometry="Left=40;Top=700;Right=130;Bottom=790;" subject="EAID_ACT_OWNER" seqno="0" style=""/>
+          <element geometry="Left=1180;Top=300;Right=1280;Bottom=390;" subject="EAID_ACT_MIDTRANS" seqno="0" style=""/>
+          <element geometry="Left=1180;Top=470;Right=1280;Bottom=560;" subject="EAID_ACT_RESEND" seqno="0" style=""/>
+          <element geometry="Left=230;Top=40;Right=450;Bottom=104;" subject="EAID_UC_REGISTER" seqno="0" style=""/>
+          <element geometry="Left=230;Top=130;Right=450;Bottom=194;" subject="EAID_UC_LOGIN" seqno="0" style=""/>
+          <element geometry="Left=230;Top=220;Right=450;Bottom=284;" subject="EAID_UC_CATALOG" seqno="0" style=""/>
+          <element geometry="Left=230;Top=310;Right=450;Bottom=374;" subject="EAID_UC_BUILD" seqno="0" style=""/>
+          <element geometry="Left=230;Top=400;Right=450;Bottom=464;" subject="EAID_UC_CHECKOUT" seqno="0" style=""/>
+          <element geometry="Left=230;Top=490;Right=450;Bottom=554;" subject="EAID_UC_TRACK" seqno="0" style=""/>
+          <element geometry="Left=230;Top=580;Right=450;Bottom=644;" subject="EAID_UC_WISHLIST" seqno="0" style=""/>
+          <element geometry="Left=560;Top=40;Right=780;Bottom=104;" subject="EAID_UC_POS" seqno="0" style=""/>
+          <element geometry="Left=560;Top=130;Right=780;Bottom=194;" subject="EAID_UC_ORDERS" seqno="0" style=""/>
+          <element geometry="Left=560;Top=220;Right=780;Bottom=284;" subject="EAID_UC_INVENTORY" seqno="0" style=""/>
+          <element geometry="Left=560;Top=310;Right=780;Bottom=374;" subject="EAID_UC_CUSTOMERS" seqno="0" style=""/>
+          <element geometry="Left=560;Top=400;Right=780;Bottom=464;" subject="EAID_UC_PAY" seqno="0" style=""/>
+          <element geometry="Left=880;Top=490;Right=1100;Bottom=554;" subject="EAID_UC_EMAIL" seqno="0" style=""/>
+          <element geometry="Left=880;Top=40;Right=1100;Bottom=104;" subject="EAID_UC_DASHBOARD" seqno="0" style=""/>
+          <element geometry="Left=880;Top=130;Right=1100;Bottom=194;" subject="EAID_UC_REPORTS" seqno="0" style=""/>
+          <element geometry="Left=880;Top=220;Right=1100;Bottom=284;" subject="EAID_UC_PRESETS" seqno="0" style=""/>
+          <element geometry="Left=880;Top=310;Right=1100;Bottom=374;" subject="EAID_UC_STAFF" seqno="0" style=""/>
+          <element geometry="Left=880;Top=400;Right=1100;Bottom=464;" subject="EAID_UC_SETTINGS" seqno="0" style=""/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_C_REGISTER" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_C_LOGIN" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_C_CATALOG" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_C_BUILD" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_C_CHECKOUT" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_C_TRACK" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_C_WISHLIST" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_C_PAY" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_S_POS" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_S_ORDERS" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_S_INVENTORY" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_S_CUSTOMERS" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_S_TRACK" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_S_PAY" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_O_DASHBOARD" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_O_REPORTS" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_O_PRESETS" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_O_STAFF" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_O_SETTINGS" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_PAY_MIDTRANS" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_EMAIL_RESEND" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_CHECKOUT_PAY" style=";Hidden=0;"/>
+        </elements>
+      </diagram>
+    </diagrams>
+  </xmi:Extension>
+</xmi:XMI>

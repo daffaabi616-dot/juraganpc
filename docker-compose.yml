@@ -1,0 +1,33 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    env_file:
+      - .env
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "4000"
+      CORS_ORIGINS: "http://localhost:3000"
+    ports:
+      - "4000:4000"
+    volumes:
+      - api-data:/app/apps/api/data
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+      args:
+        API_URL: "http://api:4000"
+    environment:
+      NEXT_PUBLIC_SITE_URL: "http://localhost:3000"
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  api-data:

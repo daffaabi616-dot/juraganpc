@@ -1,0 +1,134 @@
+[
+  {
+    "file": "wf-01",
+    "title": "Beranda"
+  },
+  {
+    "file": "wf-02",
+    "title": "Katalog komponen"
+  },
+  {
+    "file": "wf-03",
+    "title": "Detail produk"
+  },
+  {
+    "file": "wf-04",
+    "title": "Simulator rakit"
+  },
+  {
+    "file": "wf-05",
+    "title": "Bandingkan dua build"
+  },
+  {
+    "file": "wf-06",
+    "title": "Ekspor rakitan (cetak/PDF)"
+  },
+  {
+    "file": "wf-07",
+    "title": "Bandingkan komponen"
+  },
+  {
+    "file": "wf-08",
+    "title": "Checkout (wajib login)"
+  },
+  {
+    "file": "wf-09",
+    "title": "Pembayaran"
+  },
+  {
+    "file": "wf-10",
+    "title": "Masuk customer"
+  },
+  {
+    "file": "wf-11",
+    "title": "Daftar akun (3 langkah)"
+  },
+  {
+    "file": "wf-12",
+    "title": "Lupa kata sandi"
+  },
+  {
+    "file": "wf-13",
+    "title": "Akun customer"
+  },
+  {
+    "file": "wf-14",
+    "title": "Wishlist"
+  },
+  {
+    "file": "wf-15",
+    "title": "Informasi (indeks)"
+  },
+  {
+    "file": "wf-16",
+    "title": "Benchmark estimasi"
+  },
+  {
+    "file": "wf-17",
+    "title": "Video panduan"
+  },
+  {
+    "file": "wf-18",
+    "title": "Berita harga"
+  },
+  {
+    "file": "wf-19",
+    "title": "Laporan implementasi (publik)"
+  },
+  {
+    "file": "wf-20",
+    "title": "Artikel informasi"
+  },
+  {
+    "file": "wf-21",
+    "title": "Login panel staff/owner"
+  },
+  {
+    "file": "wf-22",
+    "title": "Dashboard owner"
+  },
+  {
+    "file": "wf-23",
+    "title": "POS kasir"
+  },
+  {
+    "file": "wf-24",
+    "title": "Pesanan"
+  },
+  {
+    "file": "wf-25",
+    "title": "Detail pesanan"
+  },
+  {
+    "file": "wf-26",
+    "title": "Inventaris"
+  },
+  {
+    "file": "wf-27",
+    "title": "Preset"
+  },
+  {
+    "file": "wf-28",
+    "title": "Pembelian & supplier"
+  },
+  {
+    "file": "wf-29",
+    "title": "Pelanggan"
+  },
+  {
+    "file": "wf-30",
+    "title": "Detail pelanggan"
+  },
+  {
+    "file": "wf-31",
+    "title": "Laporan panel"
+  },
+  {
+    "file": "wf-32",
+    "title": "Pengaturan & keamanan"
+  },
+  {
+    "file": "wf-33",
+    "title": "Label pengiriman (cetak)"
+  }
+]

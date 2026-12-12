@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1">
+  <xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+  <uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+    <packagedElement xmi:type="uml:Package" xmi:id="EAPK_Sequence" name="JuraganPC - Sequence Checkout" visibility="public">
+    <packagedElement xmi:type="uml:Collaboration" xmi:id="EAID_COLLAB_SEQ" name="EA_Collaboration1" visibility="public">
+        <ownedBehavior xmi:type="uml:Interaction" xmi:id="EAID_INTERACT_SEQ" name="EA_Interaction1" visibility="public">
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_LIFE_CUSTOMER" name="Customer" visibility="public" represents="EAID_LIFE_CUSTOMER_REP"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_LIFE_WEB" name="Web Checkout" visibility="public" represents="EAID_LIFE_WEB_REP"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_LIFE_API" name="API OrdersController" visibility="public" represents="EAID_LIFE_API_REP"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_LIFE_STORE" name="StoreService" visibility="public" represents="EAID_LIFE_STORE_REP"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_LIFE_MIDTRANS" name="Midtrans" visibility="public" represents="EAID_LIFE_MIDTRANS_REP"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_LIFE_EMAIL" name="Resend Email" visibility="public" represents="EAID_LIFE_EMAIL_REP"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_0" covered="EAID_LIFE_CUSTOMER"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_1" covered="EAID_LIFE_WEB"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_2" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_3" covered="EAID_LIFE_STORE"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_4" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_5" covered="EAID_LIFE_MIDTRANS"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_6" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_7" covered="EAID_LIFE_WEB"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_8" covered="EAID_LIFE_MIDTRANS"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_9" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_10" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_S_11" covered="EAID_LIFE_EMAIL"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_0" covered="EAID_LIFE_WEB"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_1" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_2" covered="EAID_LIFE_STORE"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_3" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_4" covered="EAID_LIFE_MIDTRANS"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_5" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_6" covered="EAID_LIFE_WEB"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_7" covered="EAID_LIFE_CUSTOMER"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_8" covered="EAID_LIFE_API"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_9" covered="EAID_LIFE_STORE"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_10" covered="EAID_LIFE_EMAIL"/>
+          <fragment xmi:type="uml:OccurrenceSpecification" xmi:id="EAID_FR_R_11" covered="EAID_LIFE_CUSTOMER"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_1" name="Isi data dan klik bayar" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_0" receiveEvent="EAID_FR_R_0"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_2" name="POST /orders" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_1" receiveEvent="EAID_FR_R_1"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_3" name="buildOrderItems + decrementStock" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_2" receiveEvent="EAID_FR_R_2"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_4" name="order tersimpan" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_3" receiveEvent="EAID_FR_R_3"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_5" name="POST /snap/transactions" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_4" receiveEvent="EAID_FR_R_4"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_6" name="token dan redirect_url" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_5" receiveEvent="EAID_FR_R_5"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_7" name="201 order + pembayaran" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_6" receiveEvent="EAID_FR_R_6"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_8" name="Arahkan ke pembayaran" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_7" receiveEvent="EAID_FR_R_7"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_9" name="webhook settlement" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_8" receiveEvent="EAID_FR_R_8"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_10" name="pushStatus(dibayar)" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_9" receiveEvent="EAID_FR_R_9"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_11" name="sendOrderEmail(status)" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_10" receiveEvent="EAID_FR_R_10"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_LINK_MSG_12" name="Email status pesanan" messageKind="complete" messageSort="synchCall" sendEvent="EAID_FR_S_11" receiveEvent="EAID_FR_R_11"/>
+          </ownedBehavior>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_LIFE_CUSTOMER_REP"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_LIFE_WEB_REP"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_LIFE_API_REP"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_LIFE_STORE_REP"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_LIFE_MIDTRANS_REP"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_LIFE_EMAIL_REP"/>
+    </packagedElement>
+    </packagedElement>
+  </uml:Model>
+  <xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+    <elements>
+    <element xmi:idref="EAPK_Sequence" xmi:type="uml:Package" name="JuraganPC - Sequence Checkout" scope="public">
+      <model package2="EAPK_Sequence" package="EAPK_ROOT_JPC" tpos="0" ea_localid="1" ea_eleType="package"/>
+      <properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <packageproperties version="1.0"/>
+    </element>
+    <element xmi:idref="EAID_LIFE_CUSTOMER" xmi:type="uml:Sequence" name="Customer" scope="public">
+      <model package="EAPK_Sequence" tpos="0" ea_localid="10" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Sequence" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Sequence"/>
+      <links>
+        <Sequence xmi:id="EAID_LINK_MSG_1" start="EAID_LIFE_CUSTOMER" end="EAID_LIFE_WEB"/>
+        <Sequence xmi:id="EAID_LINK_MSG_8" start="EAID_LIFE_WEB" end="EAID_LIFE_CUSTOMER"/>
+        <Sequence xmi:id="EAID_LINK_MSG_12" start="EAID_LIFE_EMAIL" end="EAID_LIFE_CUSTOMER"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_LIFE_WEB" xmi:type="uml:Sequence" name="Web Checkout" scope="public">
+      <model package="EAPK_Sequence" tpos="0" ea_localid="11" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Sequence" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Sequence"/>
+      <links>
+        <Sequence xmi:id="EAID_LINK_MSG_1" start="EAID_LIFE_CUSTOMER" end="EAID_LIFE_WEB"/>
+        <Sequence xmi:id="EAID_LINK_MSG_2" start="EAID_LIFE_WEB" end="EAID_LIFE_API"/>
+        <Sequence xmi:id="EAID_LINK_MSG_7" start="EAID_LIFE_API" end="EAID_LIFE_WEB"/>
+        <Sequence xmi:id="EAID_LINK_MSG_8" start="EAID_LIFE_WEB" end="EAID_LIFE_CUSTOMER"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_LIFE_API" xmi:type="uml:Sequence" name="API OrdersController" scope="public">
+      <model package="EAPK_Sequence" tpos="0" ea_localid="12" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Sequence" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Sequence"/>
+      <links>
+        <Sequence xmi:id="EAID_LINK_MSG_2" start="EAID_LIFE_WEB" end="EAID_LIFE_API"/>
+        <Sequence xmi:id="EAID_LINK_MSG_3" start="EAID_LIFE_API" end="EAID_LIFE_STORE"/>
+        <Sequence xmi:id="EAID_LINK_MSG_4" start="EAID_LIFE_STORE" end="EAID_LIFE_API"/>
+        <Sequence xmi:id="EAID_LINK_MSG_5" start="EAID_LIFE_API" end="EAID_LIFE_MIDTRANS"/>
+        <Sequence xmi:id="EAID_LINK_MSG_6" start="EAID_LIFE_MIDTRANS" end="EAID_LIFE_API"/>
+        <Sequence xmi:id="EAID_LINK_MSG_7" start="EAID_LIFE_API" end="EAID_LIFE_WEB"/>
+        <Sequence xmi:id="EAID_LINK_MSG_9" start="EAID_LIFE_MIDTRANS" end="EAID_LIFE_API"/>
+        <Sequence xmi:id="EAID_LINK_MSG_10" start="EAID_LIFE_API" end="EAID_LIFE_STORE"/>
+        <Sequence xmi:id="EAID_LINK_MSG_11" start="EAID_LIFE_API" end="EAID_LIFE_EMAIL"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_LIFE_STORE" xmi:type="uml:Sequence" name="StoreService" scope="public">
+      <model package="EAPK_Sequence" tpos="0" ea_localid="13" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Sequence" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Sequence"/>
+      <links>
+        <Sequence xmi:id="EAID_LINK_MSG_3" start="EAID_LIFE_API" end="EAID_LIFE_STORE"/>
+        <Sequence xmi:id="EAID_LINK_MSG_4" start="EAID_LIFE_STORE" end="EAID_LIFE_API"/>
+        <Sequence xmi:id="EAID_LINK_MSG_10" start="EAID_LIFE_API" end="EAID_LIFE_STORE"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_LIFE_MIDTRANS" xmi:type="uml:Sequence" name="Midtrans" scope="public">
+      <model package="EAPK_Sequence" tpos="0" ea_localid="14" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Sequence" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Sequence"/>
+      <links>
+        <Sequence xmi:id="EAID_LINK_MSG_5" start="EAID_LIFE_API" end="EAID_LIFE_MIDTRANS"/>
+        <Sequence xmi:id="EAID_LINK_MSG_6" start="EAID_LIFE_MIDTRANS" end="EAID_LIFE_API"/>
+        <Sequence xmi:id="EAID_LINK_MSG_9" start="EAID_LIFE_MIDTRANS" end="EAID_LIFE_API"/>
+      </links>
+    </element>
+    <element xmi:idref="EAID_LIFE_EMAIL" xmi:type="uml:Sequence" name="Resend Email" scope="public">
+      <model package="EAPK_Sequence" tpos="0" ea_localid="15" ea_eleType="element"/>
+      <properties isSpecification="false" sType="Sequence" nType="0" scope="public"/>
+      <project author="JuraganPC" version="1.0" phase="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00" complexity="1" status="Proposed"/>
+      <code gentype="&lt;none&gt;"/>
+      <style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+      <tags/>
+      <xrefs/>
+      <extendedProperties tagged="0" package_name="Sequence"/>
+      <links>
+        <Sequence xmi:id="EAID_LINK_MSG_11" start="EAID_LIFE_API" end="EAID_LIFE_EMAIL"/>
+        <Sequence xmi:id="EAID_LINK_MSG_12" start="EAID_LIFE_EMAIL" end="EAID_LIFE_CUSTOMER"/>
+      </links>
+    </element>
+    </elements>
+    <connectors>
+    <connector xmi:idref="EAID_LINK_MSG_1">
+      <source xmi:idref="EAID_LIFE_CUSTOMER">
+        <model ea_localid="10" type="Sequence" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_WEB">
+        <model ea_localid="11" type="Sequence" name="Web Checkout"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="Isi data dan klik bayar" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="1" headStyle="0" lineStyle="0"/>
+      <labels mt="Isi data dan klik bayar()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=120;PtStartY=100;PtEndX=360;PtEndY=100;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_2">
+      <source xmi:idref="EAID_LIFE_WEB">
+        <model ea_localid="11" type="Sequence" name="Web Checkout"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="POST /orders" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="2" headStyle="0" lineStyle="0"/>
+      <labels mt="POST /orders()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=360;PtStartY=140;PtEndX=600;PtEndY=140;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_3">
+      <source xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_STORE">
+        <model ea_localid="13" type="Sequence" name="StoreService"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="buildOrderItems + decrementStock" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="3" headStyle="0" lineStyle="0"/>
+      <labels mt="buildOrderItems + decrementStock()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=600;PtStartY=180;PtEndX=840;PtEndY=180;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_4">
+      <source xmi:idref="EAID_LIFE_STORE">
+        <model ea_localid="13" type="Sequence" name="StoreService"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="order tersimpan" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="4" headStyle="0" lineStyle="0"/>
+      <labels mt="order tersimpan()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=840;PtStartY=220;PtEndX=600;PtEndY=220;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_5">
+      <source xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_MIDTRANS">
+        <model ea_localid="14" type="Sequence" name="Midtrans"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="POST /snap/transactions" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="5" headStyle="0" lineStyle="0"/>
+      <labels mt="POST /snap/transactions()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=600;PtStartY=260;PtEndX=1080;PtEndY=260;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_6">
+      <source xmi:idref="EAID_LIFE_MIDTRANS">
+        <model ea_localid="14" type="Sequence" name="Midtrans"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="token dan redirect_url" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="6" headStyle="0" lineStyle="0"/>
+      <labels mt="token dan redirect_url()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=1080;PtStartY=300;PtEndX=600;PtEndY=300;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_7">
+      <source xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_WEB">
+        <model ea_localid="11" type="Sequence" name="Web Checkout"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="201 order + pembayaran" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="7" headStyle="0" lineStyle="0"/>
+      <labels mt="201 order + pembayaran()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=600;PtStartY=340;PtEndX=360;PtEndY=340;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_8">
+      <source xmi:idref="EAID_LIFE_WEB">
+        <model ea_localid="11" type="Sequence" name="Web Checkout"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_CUSTOMER">
+        <model ea_localid="10" type="Sequence" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="Arahkan ke pembayaran" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="8" headStyle="0" lineStyle="0"/>
+      <labels mt="Arahkan ke pembayaran()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=360;PtStartY=380;PtEndX=120;PtEndY=380;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_9">
+      <source xmi:idref="EAID_LIFE_MIDTRANS">
+        <model ea_localid="14" type="Sequence" name="Midtrans"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="webhook settlement" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="9" headStyle="0" lineStyle="0"/>
+      <labels mt="webhook settlement()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=1080;PtStartY=420;PtEndX=600;PtEndY=420;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_10">
+      <source xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_STORE">
+        <model ea_localid="13" type="Sequence" name="StoreService"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="pushStatus(dibayar)" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="10" headStyle="0" lineStyle="0"/>
+      <labels mt="pushStatus(dibayar)()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=600;PtStartY=460;PtEndX=840;PtEndY=460;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_11">
+      <source xmi:idref="EAID_LIFE_API">
+        <model ea_localid="12" type="Sequence" name="API OrdersController"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_EMAIL">
+        <model ea_localid="15" type="Sequence" name="Resend Email"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="sendOrderEmail(status)" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="11" headStyle="0" lineStyle="0"/>
+      <labels mt="sendOrderEmail(status)()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=600;PtStartY=500;PtEndX=1320;PtEndY=500;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    <connector xmi:idref="EAID_LINK_MSG_12">
+      <source xmi:idref="EAID_LIFE_EMAIL">
+        <model ea_localid="15" type="Sequence" name="Resend Email"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </source>
+      <target xmi:idref="EAID_LIFE_CUSTOMER">
+        <model ea_localid="10" type="Sequence" name="Customer"/>
+        <role visibility="Public" targetScope="instance"/>
+        <type aggregation="none" containment="Unspecified"/>
+        <constraints/>
+        <modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+        <style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+        <documentation/>
+        <tags/>
+        <xrefs/>
+      </target>
+      <model ea_localid="103"/>
+      <properties name="Email status pesanan" ea_type="Sequence" direction="Source -&gt; Destination"/>
+      <documentation/>
+      <appearance linemode="1" linecolor="-1" linewidth="0" seqno="12" headStyle="0" lineStyle="0"/>
+      <labels mt="Email status pesanan()"/>
+      <extendedProperties stateflags="Activation=0;ExtendActivationUp=0;" virtualInheritance="0" privatedata1="Synchronous" privatedata2="retval=void;" privatedata3="Call" privatedata4="0" privatedata5="SX=0;SY=-6;EX=0;EY=0;$LLB=;LLT=;LMT=CX=49:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" sequence_points="PtStartX=1320;PtStartY=540;PtEndX=120;PtEndY=540;"/>
+      <style/>
+      <xrefs/>
+      <tags/>
+    </connector>
+    </connectors>
+    <primitivetypes>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPrimitiveTypesPackage" name="EA_PrimitiveTypes_Package" visibility="public"/>
+    </primitivetypes>
+    <profiles/>
+    <diagrams>
+      <diagram xmi:id="EAID_DG_000103_JPC">
+        <model package="EAPK_Sequence" localID="1" owner="EAPK_Sequence"/>
+        <properties name="Sequence Checkout dan Pembayaran" type="Sequence"/>
+        <project author="JuraganPC" version="1.0" created="2026-12-12 10:00:00" modified="2026-12-12 10:00:00"/>
+        <style1 value="ShowPrivate=1;ShowProtected=1;ShowPublic=1;HideRelationships=0;Locked=0;Border=1;HighlightForeign=1;PackageContents=1;ShowDetails=0;Orientation=P;Zoom=100;ShowTags=0;ShowShape=1;ConnectorNotation=UML 2.1;"/>
+        <style2 value="ExcludeRTF=0;DocAll=0;HideQuals=0;SeqTopMargin=50;SwimlanesActive=1;MatrixActive=0;Theme=:119;SuppressedCompartments=;"/>
+        <swimlanes value="locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;"/>
+        <matrixitems value="locked=false;matrixactive=false;swimlanesactive=true;kanbanactive=false;width=1;clrLine=0;"/>
+        <extendedProperties/>
+        <elements>
+          <element geometry="Left=40;Top=40;Right=200;Bottom=660;" subject="EAID_LIFE_CUSTOMER" seqno="0" style=""/>
+          <element geometry="Left=280;Top=40;Right=440;Bottom=660;" subject="EAID_LIFE_WEB" seqno="0" style=""/>
+          <element geometry="Left=520;Top=40;Right=680;Bottom=660;" subject="EAID_LIFE_API" seqno="0" style=""/>
+          <element geometry="Left=760;Top=40;Right=920;Bottom=660;" subject="EAID_LIFE_STORE" seqno="0" style=""/>
+          <element geometry="Left=1000;Top=40;Right=1160;Bottom=660;" subject="EAID_LIFE_MIDTRANS" seqno="0" style=""/>
+          <element geometry="Left=1240;Top=40;Right=1400;Bottom=660;" subject="EAID_LIFE_EMAIL" seqno="0" style=""/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_1" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_2" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_3" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_4" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_5" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_6" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_7" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_8" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_9" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_10" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_11" style=";Hidden=0;"/>
+          <element geometry="SX=0;SY=0;EX=0;EY=0;Path=;" subject="EAID_LINK_MSG_12" style=";Hidden=0;"/>
+        </elements>
+      </diagram>
+    </diagrams>
+  </xmi:Extension>
+</xmi:XMI>
